@@ -1,0 +1,20 @@
+check	id	name	position	detail
+outside-node	965	Highway	(-3236.8, 28.0, 8640.0)	building=Road Connection;ok
+outside-node	3488	Highway	(8640.0, 50.0, -1808.2)	building=Road Connection;ok
+outside-node	3783	Highway	(8640.0, 44.0, 505.5)	building=Road Connection;ok
+outside-node	3792	Highway	(-1162.6, 281.8, -8640.0)	building=Road Connection;ok
+outside-node	10377	Highway	(-8640.0, 171.3, -186.8)	building=Road Connection;ok
+outside-node	10511	Highway	(1455.7, 138.7, -8640.0)	building=Road Connection;ok
+outside-node	12071	Train Connection Track	(8640.0, 52.0, -2470.7)	building=Train Connection;ok
+outside-node	12095	Highway	(-1184.6, 277.7, -8640.0)	building=Road Connection;ok
+outside-node	19343	Highway	(8640.0, 45.8, -55.3)	building=Road Connection;ok
+outside-node	20096	Highway	(8640.0, 44.0, 483.5)	building=Road Connection;ok
+outside-node	22081	Highway	(-3209.5, 28.0, 8640.0)	building=Road Connection;ok
+outside-node	25895	Highway	(1477.7, 135.1, -8640.0)	building=Road Connection;ok
+outside-node	27203	Train Connection Track	(-8640.0, 80.0, 2729.8)	building=Train Connection;ok
+outside-node	27904	Highway	(8640.0, 49.9, -1786.2)	building=Road Connection;ok
+outside-node	30466	Highway	(-8640.0, 169.5, -212.5)	building=Road Connection;ok
+outside-node	32485	Highway	(8640.0, 45.6, -77.3)	building=Road Connection;ok
+station	4231	Downtown Mountain View Caltrain Station	(274.5, 63.0, -517.6)	connectionNodes=4;expected=4;waitingNodes=2;failedSegments=0;intercityTrains=2;ok
+station	37054	San Antonio Caltrain Station	(-2452.1, 53.4, 893.8)	connectionNodes=4;expected=4;waitingNodes=2;failedSegments=0;intercityTrains=2;ok
+station	43902	Sunnyvale Caltrain Station	(4273.9, 66.6, -2263.7)	connectionNodes=4;expected=4;waitingNodes=2;failedSegments=0;intercityTrains=2;ok

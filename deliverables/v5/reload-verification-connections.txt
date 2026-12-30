@@ -1,0 +1,7 @@
+Native drivable road segments: 19972
+Isolated road nodes: 0
+Buildings without return road routes: 0
+Public transport route failures: 0
+Invalid native junction routing: 0
+Native level crossings: 8 of 8 planned
+Invalid level crossings or Shoreline/Central joins: 0

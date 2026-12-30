@@ -1,0 +1,418 @@
+{
+  "mismatches": 2399,
+  "changes": [
+    {
+      "old": "office",
+      "new": "None",
+      "officialZone": "PF",
+      "count": 37
+    },
+    {
+      "old": "office",
+      "new": "residential_high",
+      "officialZone": "P",
+      "count": 15
+    },
+    {
+      "old": "residential",
+      "new": "office",
+      "officialZone": "P",
+      "count": 16
+    },
+    {
+      "old": "commercial",
+      "new": "industry",
+      "officialZone": "MM",
+      "count": 18
+    },
+    {
+      "old": "residential",
+      "new": "None",
+      "officialZone": "P",
+      "count": 17
+    },
+    {
+      "old": "industry",
+      "new": "residential_high",
+      "officialZone": "P",
+      "count": 2
+    },
+    {
+      "old": "office",
+      "new": "industry",
+      "officialZone": "MM",
+      "count": 56
+    },
+    {
+      "old": "industry",
+      "new": "office",
+      "officialZone": "P",
+      "count": 30
+    },
+    {
+      "old": "residential",
+      "new": "residential_high",
+      "officialZone": "R3",
+      "count": 1563
+    },
+    {
+      "old": "residential",
+      "new": "residential_high",
+      "officialZone": "P",
+      "count": 363
+    },
+    {
+      "old": "residential",
+      "new": "None",
+      "officialZone": "PF",
+      "count": 126
+    },
+    {
+      "old": "commercial",
+      "new": "residential_high",
+      "officialZone": "P",
+      "count": 4
+    },
+    {
+      "old": "office",
+      "new": "residential_high",
+      "officialZone": "R4",
+      "count": 3
+    },
+    {
+      "old": "office",
+      "new": "commercial",
+      "officialZone": "CS",
+      "count": 21
+    },
+    {
+      "old": "office",
+      "new": "None",
+      "officialZone": "P",
+      "count": 14
+    },
+    {
+      "old": "residential",
+      "new": "office",
+      "officialZone": "ML",
+      "count": 7
+    },
+    {
+      "old": "industry",
+      "new": "office",
+      "officialZone": "CO",
+      "count": 3
+    },
+    {
+      "old": "industry",
+      "new": "residential_high",
+      "officialZone": "R3",
+      "count": 13
+    },
+    {
+      "old": "office",
+      "new": "residential_high",
+      "officialZone": "R3",
+      "count": 13
+    },
+    {
+      "old": "industry",
+      "new": "commercial",
+      "officialZone": "CS",
+      "count": 14
+    },
+    {
+      "old": "industry",
+      "new": "commercial",
+      "officialZone": "CRA",
+      "count": 1
+    },
+    {
+      "old": "residential",
+      "new": "office",
+      "officialZone": "CO",
+      "count": 2
+    },
+    {
+      "old": "office",
+      "new": "residential",
+      "officialZone": "R1",
+      "count": 3
+    },
+    {
+      "old": "residential_high",
+      "new": "residential",
+      "officialZone": "R1",
+      "count": 15
+    },
+    {
+      "old": "residential",
+      "new": "industry",
+      "officialZone": "MM",
+      "count": 3
+    },
+    {
+      "old": "residential_high",
+      "new": "None",
+      "officialZone": "PF",
+      "count": 3
+    },
+    {
+      "old": "commercial",
+      "new": "office",
+      "officialZone": "P",
+      "count": 2
+    },
+    {
+      "old": "residential",
+      "new": "industry",
+      "officialZone": "P",
+      "count": 3
+    },
+    {
+      "old": "office",
+      "new": "industry",
+      "officialZone": "P",
+      "count": 1
+    },
+    {
+      "old": "office",
+      "new": "commercial",
+      "officialZone": "P",
+      "count": 1
+    },
+    {
+      "old": "residential_high",
+      "new": "office",
+      "officialZone": "CO",
+      "count": 1
+    },
+    {
+      "old": "industry",
+      "new": "residential_high",
+      "officialZone": "R4",
+      "count": 1
+    },
+    {
+      "old": "residential_high",
+      "new": "residential",
+      "officialZone": "R2",
+      "count": 9
+    },
+    {
+      "old": "commercial",
+      "new": "office",
+      "officialZone": "CO",
+      "count": 1
+    },
+    {
+      "old": "office",
+      "new": "residential",
+      "officialZone": "RMH",
+      "count": 1
+    },
+    {
+      "old": "residential",
+      "new": "residential_high",
+      "officialZone": "R4",
+      "count": 10
+    },
+    {
+      "old": "residential",
+      "new": "None",
+      "officialZone": "A",
+      "count": 3
+    },
+    {
+      "old": "residential",
+      "new": "commercial",
+      "officialZone": "CS",
+      "count": 1
+    },
+    {
+      "old": "residential",
+      "new": "commercial",
+      "officialZone": "P",
+      "count": 1
+    },
+    {
+      "old": "residential",
+      "new": "commercial",
+      "officialZone": "CN",
+      "count": 1
+    },
+    {
+      "old": "residential_high",
+      "new": "industry",
+      "officialZone": "MM",
+      "count": 1
+    }
+  ],
+  "examples": [
+    {
+      "osm": "821621412",
+      "name": "",
+      "old": "office",
+      "new": null,
+      "zoneCode": "PF",
+      "zoneClass": "PF",
+      "zoneId": "2848",
+      "planSubarea": "",
+      "generalPlan": "P-I"
+    },
+    {
+      "osm": "694568587",
+      "name": "",
+      "old": "office",
+      "new": "residential_high",
+      "zoneCode": "P(7)",
+      "zoneClass": "P",
+      "zoneId": "2979",
+      "planSubarea": "",
+      "generalPlan": "R-4MHD"
+    },
+    {
+      "osm": "821621411",
+      "name": "",
+      "old": "office",
+      "new": null,
+      "zoneCode": "PF",
+      "zoneClass": "PF",
+      "zoneId": "2848",
+      "planSubarea": "",
+      "generalPlan": "P-I"
+    },
+    {
+      "osm": "1382735927",
+      "name": "",
+      "old": "residential",
+      "new": "office",
+      "zoneCode": "P(39)",
+      "zoneClass": "P",
+      "zoneId": "3182",
+      "planSubarea": "General Character Area",
+      "generalPlan": "OI-2"
+    },
+    {
+      "osm": "609011452",
+      "name": "Costco",
+      "old": "commercial",
+      "new": "industry",
+      "zoneCode": "MM-40",
+      "zoneClass": "MM",
+      "zoneId": "3124",
+      "planSubarea": "",
+      "generalPlan": "C-I/RC"
+    },
+    {
+      "osm": "1205387202",
+      "name": "",
+      "old": "office",
+      "new": null,
+      "zoneCode": "PF",
+      "zoneClass": "PF",
+      "zoneId": "2848",
+      "planSubarea": "",
+      "generalPlan": "P-I"
+    },
+    {
+      "osm": "997587278",
+      "name": "",
+      "old": "office",
+      "new": null,
+      "zoneCode": "PF",
+      "zoneClass": "PF",
+      "zoneId": "2848",
+      "planSubarea": "",
+      "generalPlan": "P-I"
+    },
+    {
+      "osm": "30316404",
+      "name": "North Parking",
+      "old": "residential",
+      "new": null,
+      "zoneCode": "P(24)",
+      "zoneClass": "P",
+      "zoneId": "2934",
+      "planSubarea": "",
+      "generalPlan": "P-I"
+    },
+    {
+      "osm": "694568586",
+      "name": "Google X",
+      "old": "office",
+      "new": "residential_high",
+      "zoneCode": "P(7)",
+      "zoneClass": "P",
+      "zoneId": "2979",
+      "planSubarea": "",
+      "generalPlan": "R-4MHD"
+    },
+    {
+      "osm": "30906590",
+      "name": "PAMF Mountain View Center",
+      "old": "residential",
+      "new": null,
+      "zoneCode": "P(38)",
+      "zoneClass": "P",
+      "zoneId": "3184",
+      "planSubarea": "Medium Intensity Corridor ",
+      "generalPlan": "P-I"
+    },
+    {
+      "osm": "369057406",
+      "name": "",
+      "old": "office",
+      "new": "residential_high",
+      "zoneCode": "P(7)",
+      "zoneClass": "P",
+      "zoneId": "2979",
+      "planSubarea": "",
+      "generalPlan": "R-4MHD"
+    },
+    {
+      "osm": "41841317",
+      "name": "",
+      "old": "office",
+      "new": null,
+      "zoneCode": "PF",
+      "zoneClass": "PF",
+      "zoneId": "2848",
+      "planSubarea": "",
+      "generalPlan": "P-I"
+    },
+    {
+      "osm": "301690499",
+      "name": "",
+      "old": "industry",
+      "new": "residential_high",
+      "zoneCode": "P(37)",
+      "zoneClass": "P",
+      "zoneId": "3132",
+      "planSubarea": "",
+      "generalPlan": "R-4MHD"
+    },
+    {
+      "osm": "344644103",
+      "name": "Women's Hospital",
+      "old": "residential",
+      "new": null,
+      "zoneCode": "P(24)",
+      "zoneClass": "P",
+      "zoneId": "2934",
+      "planSubarea": "",
+      "generalPlan": "P-I"
+    },
+    {
+      "osm": "35603258",
+      "name": "Guzik Technical Enterprises",
+      "old": "office",
+      "new": "industry",
+      "zoneCode": "MM-40",
+      "zoneClass": "MM",
+      "zoneId": "3124",
+      "planSubarea": "",
+      "generalPlan": "OI-GI"
+    }
+  ]
+}

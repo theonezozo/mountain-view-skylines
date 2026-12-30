@@ -1,0 +1,25 @@
+City: Mountain View, California
+Simulation frame: 105682
+Buildings: 14605
+Residential buildings: 9304
+Citizens: 31566
+Network segments: 30765
+City population: 27863
+Native simulation errors: 0
+Vehicles: 1578
+Active citizen instances: 2205
+Outside connections: 18
+Unlocked tiles: 25
+Completed buildings: 10097
+Road access warnings: 3
+Abandoned buildings: 0
+Electricity warnings: 89
+Water warnings: 0
+Electricity capacity/demand: 1280000/520000
+Water capacity/demand: 1440000/652112
+Sewage capacity/demand: 1280000/652112
+Water pollution: 0
+Flooded buildings: 0
+Invalid native lots: 2
+Coastal terrain failures: 0
+Surface water cells: 132964

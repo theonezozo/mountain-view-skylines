@@ -1,0 +1,4 @@
+name	type	stops	vehicles	failedPaths	pendingPaths	flags
+Caltrain - San Antonio / Mountain View / Sunnyvale	Train	4	4	0	0	Created, Complete, CompleteSet, CustomName
+Mountain View Transit Center - North Bayshore	Bus	6	27	0	0	Created, Complete, CompleteSet, CustomName
+Mountain View Transit Center - Civic Center and South	Bus	6	31	0	0	Created, Complete, CompleteSet, CustomName

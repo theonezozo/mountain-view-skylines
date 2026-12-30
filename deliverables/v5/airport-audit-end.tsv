@@ -1,0 +1,15 @@
+kind	id	name	position	detail
+airport	47281	Moffett Federal Airfield (KNUQ)	(2797.5, 44.0, 2090.6)	model=Airport;flags=Created, CustomName, Completed, Active, ZonesUpdated;problems=None;access=2894(Basic Road);powered=True;water=True;sewage=True;electricityBuffer=0;waterBuffer=0;sewageBuffer=0;productionRate=100;lineInfo=Airplane Line;transport=Airplane;connectionNodes=2;waitingNodes=1;failedSegments=0;ownVehicles=2;intercityPlanes=2
+apron	9813	Airport Apron	(2745.7, 44.0, 2069.5)	parent=47281;flags=Created, Untouchable, FixedHeight, Completed, Active, ZonesUpdated;problems=None
+node	5821	Airplane Line	(7022.2, 93.0, -8589.3)	flags=Created, Junction, Untouchable, Fixed;segments=2;lane=8821:Airplane Connection Path;laneOffset=128;line=0;maxWait=255;problems=None
+node	28731	Airplane Line	(2747.2, 44.0, 2113.3)	flags=Created, Junction, Untouchable, Fixed;segments=2;lane=18674:Airplane Stop;laneOffset=128;line=0;maxWait=0;problems=None
+node	13056	Airplane Runway	(2592.0, 44.0, 2266.0)	flags=Created, End, Untouchable, OnGround;segments=1;lane=5163:Airplane Path;laneOffset=0;line=0;maxWait=0;problems=None
+node	31237	Airplane Runway	(2607.2, 44.0, 2228.9)	flags=Created, Junction, Untouchable, OnGround, ForbidLaneConnection, Transition;segments=3;lane=none;laneOffset=0;line=0;maxWait=0;problems=None
+node	3878	Airplane Runway	(2637.4, 44.0, 2154.9)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;lane=none;laneOffset=0;line=0;maxWait=0;problems=None
+node	2920	Airplane Runway	(2667.6, 44.0, 2080.8)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;lane=none;laneOffset=0;line=0;maxWait=0;problems=None
+node	17024	Airplane Runway	(2697.8, 44.0, 2006.7)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;lane=none;laneOffset=0;line=0;maxWait=0;problems=None
+node	304	Airplane Runway	(2728.1, 44.0, 1932.7)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;lane=none;laneOffset=0;line=0;maxWait=0;problems=None
+node	30031	Airplane Runway	(2758.3, 44.0, 1858.6)	flags=Created, Junction, Untouchable, OnGround, ForbidLaneConnection, Transition;segments=3;lane=none;laneOffset=0;line=0;maxWait=0;problems=None
+node	16387	Airplane Runway	(2773.4, 44.0, 1821.6)	flags=Created, End, Untouchable, OnGround;segments=1;lane=5163:Airplane Path;laneOffset=0;line=0;maxWait=0;problems=None
+nodes	47281	Moffett Federal Airfield (KNUQ)		Airplane Line=2;Pedestrian Connection Inside=5;Airplane Stop=3;Airplane Taxiway=7;Airplane Runway=8
+flight-path	0			nodes=34;segments=33

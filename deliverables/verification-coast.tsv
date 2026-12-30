@@ -1,0 +1,9 @@
+x	z	rawHeight	surfaceHeight	waterFloor	waterLevel	expected
+-640	2500	44.95227	44.9375	44.96875	0	dry land
+-300	2500	46.32577	46.3125	46.26563	0	dry land
+-1000	2200	44.05743	44.04688	44.0625	0	dry land
+-1000	2800	44	44	43.98438	0	dry land
+-1216	3120	44	44	44	0	dry land
+1248	2608	44	44	44	0	dry land
+1600	2800	44	44	44	0	dry land
+-1104	3728	32	32	32	39.71875	lake

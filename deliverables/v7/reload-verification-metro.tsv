@@ -1,0 +1,126 @@
+kind	id	name	position	detail
+station	6100	Middlefield VTA Light Rail Station	(2469.3, 58.7, -392.8)	model=Metro Entrance;flags=Created, CustomName, Completed, Active, ZonesUpdated;problems=None;access=14117(Basic Road);powered=True;water=True;sewage=True;electricityBuffer=0;transport=Metro;ownVehicles=0;ends=2
+node	28776	Pedestrian Connection Underground	(2458.4, 46.9, -408.4)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=19723:Metro Station Track:lane121734;line=0;problems=None
+node	6737	Pedestrian Connection Underground	(2457.1, 46.9, -370.4)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=19723:Metro Station Track:lane156449;line=0;problems=None
+node	16825	Pedestrian Connection Underground	(2452.0, 55.4, -387.7)	flags=Created, Bend, Untouchable, ForbidLaneConnection;segments=2;elevation=4;lane=none;line=0;problems=None
+segment	24583	Pedestrian Connection Underground	(2452.0, 55.4, -387.7)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=6737;toPosition=(2457.1, 46.9, -370.4);startDirection=(0.3, -0.5, 1.0);endDirection=(-0.3, 0.5, -1.0)
+node	28873	Metro Station Track	(2437.4, 46.9, -458.5)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+node	14936	Metro Station Track	(2478.1, 46.9, -320.3)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+segment	19723	Metro Station Track	(2478.1, 46.9, -320.3)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=28873;toPosition=(2437.4, 46.9, -458.5);startDirection=(-0.3, 0.0, -1.0);endDirection=(0.3, 0.0, 1.0)
+segment	17215	Metro Track	(2478.1, 46.9, -320.3)	flags=Created;to=25571;toPosition=(2484.9, 46.1, -297.3);startDirection=(0.3, 0.0, 1.0);endDirection=(-0.3, 0.0, -1.0)
+node	28519	Pedestrian Connection Surface	(2463.5, 55.4, -391.1)	flags=Created, Junction, Untouchable, OnGround, ForbidLaneConnection;segments=3;elevation=0;lane=none;line=0;problems=None
+segment	35709	Pedestrian Connection Underground	(2463.5, 55.4, -391.1)	flags=Created, Untouchable;to=16825;toPosition=(2452.0, 55.4, -387.7);startDirection=(-1.0, 0.0, 0.3);endDirection=(1.0, 0.0, -0.3)
+segment	19812	Pedestrian Connection Underground	(2463.5, 55.4, -391.1)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=28776;toPosition=(2458.4, 46.9, -408.4);startDirection=(-0.3, -0.5, -1.0);endDirection=(0.3, 0.5, 1.0)
+node	12362	Pedestrian Connection Surface	(2466.6, 55.4, -392.0)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	20785	Pedestrian Connection Surface	(2466.6, 55.4, -392.0)	flags=Created, Untouchable;to=28519;toPosition=(2463.5, 55.4, -391.1);startDirection=(-1.0, 0.0, 0.3);endDirection=(1.0, 0.0, -0.3)
+node	20484	Pedestrian Connection Surface	(2471.4, 58.9, -393.4)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	28617	Pedestrian Connection Surface	(2471.4, 58.9, -393.4)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=12362;toPosition=(2466.6, 55.4, -392.0);startDirection=(-1.0, 0.0, 0.3);endDirection=(1.0, 0.0, -0.3)
+node	30546	Pedestrian Connection Surface	(2477.9, 58.7, -395.3)	flags=Created, End, Untouchable, OnGround;segments=1;elevation=0;lane=14117:Basic Road:lane180682;line=0;problems=None
+segment	4143	Pedestrian Connection Surface	(2477.9, 58.7, -395.3)	flags=Created, Untouchable, End;to=20484;toPosition=(2471.4, 58.9, -393.4);startDirection=(-1.0, 0.0, 0.3);endDirection=(1.0, 0.0, -0.3)
+nodes	6100	Middlefield VTA Light Rail Station		Pedestrian Connection Underground=3;Metro Station Track=2;Pedestrian Connection Surface=4;disabled=0
+station	7302	Bayshore/NASA VTA Light Rail Station	(2596.7, 51.4, 603.1)	model=Metro Entrance;flags=Created, CustomName, Completed, Active, ZonesUpdated;problems=None;access=15288(Basic Road);powered=True;water=True;sewage=True;electricityBuffer=0;transport=Metro;ownVehicles=1;ends=2
+node	30880	Pedestrian Connection Underground	(2582.1, 39.1, 615.2)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=3799:Metro Station Track:lane43270;line=0;problems=None
+node	1814	Pedestrian Connection Underground	(2620.0, 39.1, 613.4)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=3799:Metro Station Track:lane83023;line=0;problems=None
+node	11221	Pedestrian Connection Underground	(2603.2, 47.6, 619.9)	flags=Created, Bend, Untouchable, ForbidLaneConnection;segments=2;elevation=4;lane=none;line=0;problems=None
+segment	15280	Pedestrian Connection Underground	(2603.2, 47.6, 619.9)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=1814;toPosition=(2620.0, 39.1, 613.4);startDirection=(0.9, -0.5, -0.4);endDirection=(-0.9, 0.5, 0.4)
+node	450	Metro Station Track	(2533.9, 39.1, 640.3)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+node	24038	Metro Station Track	(2668.2, 39.1, 588.3)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+segment	3799	Metro Station Track	(2668.2, 39.1, 588.3)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=450;toPosition=(2533.9, 39.1, 640.3);startDirection=(-0.9, 0.0, 0.4);endDirection=(0.9, 0.0, -0.4)
+segment	16362	Metro Track	(2668.2, 39.1, 588.3)	flags=Created;to=17493;toPosition=(2690.5, 39.3, 579.6);startDirection=(0.9, 0.0, -0.4);endDirection=(-0.9, 0.0, 0.4)
+node	30152	Pedestrian Connection Surface	(2598.9, 47.6, 608.7)	flags=Created, Junction, Untouchable, OnGround, ForbidLaneConnection;segments=3;elevation=0;lane=none;line=0;problems=None
+segment	2750	Pedestrian Connection Underground	(2598.9, 47.6, 608.7)	flags=Created, Untouchable;to=11221;toPosition=(2603.2, 47.6, 619.9);startDirection=(0.4, 0.0, 0.9);endDirection=(-0.4, 0.0, -0.9)
+segment	14594	Pedestrian Connection Underground	(2598.9, 47.6, 608.7)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=30880;toPosition=(2582.1, 39.1, 615.2);startDirection=(-0.9, -0.5, 0.4);endDirection=(0.9, 0.5, -0.4)
+node	32576	Pedestrian Connection Surface	(2597.7, 47.6, 605.7)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	22205	Pedestrian Connection Surface	(2597.7, 47.6, 605.7)	flags=Created, Untouchable;to=30152;toPosition=(2598.9, 47.6, 608.7);startDirection=(0.4, 0.0, 0.9);endDirection=(-0.4, 0.0, -0.9)
+node	7032	Pedestrian Connection Surface	(2595.9, 51.1, 601.0)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	31608	Pedestrian Connection Surface	(2595.9, 51.1, 601.0)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=32576;toPosition=(2597.7, 47.6, 605.7);startDirection=(0.4, -0.1, 0.9);endDirection=(-0.4, 0.0, -0.9)
+node	15577	Pedestrian Connection Surface	(2593.4, 51.5, 594.7)	flags=Created, End, Untouchable, OnGround;segments=1;elevation=0;lane=15288:Basic Road:lane46552;line=0;problems=None
+segment	6136	Pedestrian Connection Surface	(2593.4, 51.5, 594.7)	flags=Created, Untouchable, End;to=7032;toPosition=(2595.9, 51.1, 601.0);startDirection=(0.4, -0.1, 0.9);endDirection=(-0.4, 0.1, -0.9)
+nodes	7302	Bayshore/NASA VTA Light Rail Station		Pedestrian Connection Underground=3;Metro Station Track=2;Pedestrian Connection Surface=4;disabled=0
+station	9517	Downtown Mountain View VTA Light Rail Station	(130.0, 62.0, -491.8)	model=Metro Entrance;flags=Created, CustomName, Completed, Active, ZonesUpdated;problems=None;access=25353(Basic Road);powered=True;water=True;sewage=True;electricityBuffer=0;transport=Metro;ownVehicles=0;ends=2
+node	27948	Pedestrian Connection Underground	(116.6, 50.0, -478.3)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=6849:Metro Station Track:lane58679;line=0;problems=None
+node	19969	Pedestrian Connection Underground	(154.2, 50.0, -483.7)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=6849:Metro Station Track:lane31105;line=0;problems=None
+node	31382	Pedestrian Connection Underground	(138.1, 58.5, -475.7)	flags=Created, Bend, Untouchable, ForbidLaneConnection;segments=2;elevation=4;lane=none;line=0;problems=None
+segment	2651	Pedestrian Connection Underground	(138.1, 58.5, -475.7)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=19969;toPosition=(154.2, 50.0, -483.7);startDirection=(0.9, -0.5, -0.4);endDirection=(-0.9, 0.5, 0.4)
+node	19508	Metro Station Track	(71.0, 50.0, -448.8)	flags=Created, End, Untouchable, Underground;segments=1;elevation=12;lane=none;line=0;problems=None
+node	10521	Metro Station Track	(199.8, 50.0, -513.2)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+segment	6849	Metro Station Track	(199.8, 50.0, -513.2)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=19508;toPosition=(71.0, 50.0, -448.8);startDirection=(-0.9, 0.0, 0.4);endDirection=(0.9, 0.0, -0.4)
+segment	18564	Metro Track	(199.8, 50.0, -513.2)	flags=Created;to=29576;toPosition=(221.3, 50.7, -524.0);startDirection=(0.9, 0.0, -0.4);endDirection=(-0.9, 0.0, 0.4)
+node	20682	Pedestrian Connection Surface	(132.7, 58.5, -486.4)	flags=Created, Junction, Untouchable, OnGround, ForbidLaneConnection;segments=3;elevation=0;lane=none;line=0;problems=None
+segment	23195	Pedestrian Connection Underground	(132.7, 58.5, -486.4)	flags=Created, Untouchable;to=31382;toPosition=(138.1, 58.5, -475.7);startDirection=(0.4, 0.0, 0.9);endDirection=(-0.4, 0.0, -0.9)
+segment	32430	Pedestrian Connection Underground	(132.7, 58.5, -486.4)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=27948;toPosition=(116.6, 50.0, -478.3);startDirection=(-0.9, -0.5, 0.4);endDirection=(0.9, 0.5, -0.4)
+node	12592	Pedestrian Connection Surface	(131.3, 58.5, -489.3)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	31497	Pedestrian Connection Surface	(131.3, 58.5, -489.3)	flags=Created, Untouchable;to=20682;toPosition=(132.7, 58.5, -486.4);startDirection=(0.4, 0.0, 0.9);endDirection=(-0.4, 0.0, -0.9)
+node	3893	Pedestrian Connection Surface	(129.0, 62.0, -493.7)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	18856	Pedestrian Connection Surface	(129.0, 62.0, -493.7)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=12592;toPosition=(131.3, 58.5, -489.3);startDirection=(0.4, 0.0, 0.9);endDirection=(-0.4, 0.0, -0.9)
+node	32333	Pedestrian Connection Surface	(126.0, 62.0, -499.8)	flags=Created, End, Untouchable, OnGround;segments=1;elevation=0;lane=25353:Basic Road:lane108453;line=0;problems=None
+segment	27426	Pedestrian Connection Surface	(126.0, 62.0, -499.8)	flags=Created, Untouchable, End;to=3893;toPosition=(129.0, 62.0, -493.7);startDirection=(0.4, 0.0, 0.9);endDirection=(-0.4, 0.0, -0.9)
+nodes	9517	Downtown Mountain View VTA Light Rail Station		Pedestrian Connection Underground=3;Metro Station Track=2;Pedestrian Connection Surface=4;disabled=0
+station	12785	Moffett Park VTA Light Rail Station	(3973.5, 49.9, 378.5)	model=Metro Entrance;flags=Created, CustomName, Completed, Active, ZonesUpdated;problems=None;access=32488(Small 4 Lane Road);powered=True;water=True;sewage=True;electricityBuffer=0;transport=Metro;ownVehicles=1;ends=2
+node	21853	Pedestrian Connection Underground	(3955.4, 37.9, 384.1)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=18117:Metro Station Track:lane243417;line=0;problems=None
+node	12221	Pedestrian Connection Underground	(3991.1, 37.9, 396.9)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=18117:Metro Station Track:lane35059;line=0;problems=None
+node	20117	Pedestrian Connection Underground	(3973.1, 46.4, 396.5)	flags=Created, Bend, Untouchable, ForbidLaneConnection;segments=2;elevation=4;lane=none;line=0;problems=None
+segment	6376	Pedestrian Connection Underground	(3973.1, 46.4, 396.5)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=12221;toPosition=(3991.1, 37.9, 396.9);startDirection=(1.0, -0.5, 0.0);endDirection=(-1.0, 0.5, 0.0)
+node	6800	Metro Station Track	(3901.3, 37.9, 388.8)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+node	8888	Metro Station Track	(4045.2, 37.9, 392.2)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+segment	18117	Metro Station Track	(4045.2, 37.9, 392.2)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=6800;toPosition=(3901.3, 37.9, 388.8);startDirection=(-1.0, 0.0, 0.0);endDirection=(1.0, 0.0, 0.0)
+segment	35732	Metro Track	(4045.2, 37.9, 392.2)	flags=Created;to=227;toPosition=(4069.2, 37.1, 392.7);startDirection=(1.0, 0.0, 0.0);endDirection=(-1.0, 0.0, 0.0)
+node	30942	Pedestrian Connection Surface	(3973.4, 46.4, 384.5)	flags=Created, Junction, Untouchable, OnGround, ForbidLaneConnection;segments=3;elevation=0;lane=none;line=0;problems=None
+segment	27987	Pedestrian Connection Underground	(3973.4, 46.4, 384.5)	flags=Created, Untouchable;to=20117;toPosition=(3973.1, 46.4, 396.5);startDirection=(0.0, 0.0, 1.0);endDirection=(0.0, 0.0, -1.0)
+segment	682	Pedestrian Connection Underground	(3973.4, 46.4, 384.5)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=21853;toPosition=(3955.4, 37.9, 384.1);startDirection=(-1.0, -0.5, 0.0);endDirection=(1.0, 0.5, 0.0)
+node	30789	Pedestrian Connection Surface	(3973.5, 46.4, 381.3)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	34600	Pedestrian Connection Surface	(3973.5, 46.4, 381.3)	flags=Created, Untouchable;to=30942;toPosition=(3973.4, 46.4, 384.5);startDirection=(0.0, 0.0, 1.0);endDirection=(0.0, 0.0, -1.0)
+node	29868	Pedestrian Connection Surface	(3973.6, 49.9, 376.3)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	8141	Pedestrian Connection Surface	(3973.6, 49.9, 376.3)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=30789;toPosition=(3973.5, 46.4, 381.3);startDirection=(0.0, 0.0, 1.0);endDirection=(0.0, 0.0, -1.0)
+node	16801	Pedestrian Connection Surface	(3973.7, 49.9, 369.5)	flags=Created, End, Untouchable, OnGround;segments=1;elevation=0;lane=32488:Small 4 Lane Road:lane192290;line=0;problems=None
+segment	24664	Pedestrian Connection Surface	(3973.7, 49.9, 369.5)	flags=Created, Untouchable, End;to=29868;toPosition=(3973.6, 49.9, 376.3);startDirection=(0.0, 0.0, 1.0);endDirection=(0.0, 0.0, -1.0)
+nodes	12785	Moffett Park VTA Light Rail Station		Pedestrian Connection Underground=3;Metro Station Track=2;Pedestrian Connection Surface=4;disabled=0
+station	22664	Whisman VTA Light Rail Station	(1813.2, 65.4, -794.3)	model=Metro Entrance;flags=Created, CustomName, Completed, Active, ZonesUpdated;problems=None;access=29687(Basic Road);powered=True;water=True;sewage=True;electricityBuffer=0;transport=Metro;ownVehicles=2;ends=2
+node	19739	Pedestrian Connection Underground	(1795.3, 53.2, -800.7)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=7223:Metro Station Track:lane191246;line=0;problems=None
+node	10270	Pedestrian Connection Underground	(1816.1, 53.2, -769.0)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=7223:Metro Station Track:lane214188;line=0;problems=None
+node	634	Pedestrian Connection Underground	(1802.0, 61.7, -780.1)	flags=Created, Bend, Untouchable, ForbidLaneConnection;segments=2;elevation=4;lane=none;line=0;problems=None
+segment	33755	Pedestrian Connection Underground	(1802.0, 61.7, -780.1)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=10270;toPosition=(1816.1, 53.2, -769.0);startDirection=(0.8, -0.5, 0.6);endDirection=(-0.8, 0.5, -0.6)
+node	164	Metro Station Track	(1749.3, 53.2, -829.6)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+node	13554	Metro Station Track	(1862.2, 53.2, -740.1)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+segment	7223	Metro Station Track	(1862.2, 53.2, -740.1)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=164;toPosition=(1749.3, 53.2, -829.6);startDirection=(-0.8, 0.0, -0.6);endDirection=(0.8, 0.0, 0.6)
+segment	10453	Metro Track	(1862.2, 53.2, -740.1)	flags=Created;to=20105;toPosition=(1881.0, 51.5, -725.2);startDirection=(0.8, 0.0, 0.6);endDirection=(-0.8, 0.0, -0.6)
+node	13484	Pedestrian Connection Surface	(1809.5, 61.7, -789.5)	flags=Created, Junction, Untouchable, OnGround, ForbidLaneConnection;segments=3;elevation=0;lane=none;line=0;problems=None
+segment	31357	Pedestrian Connection Underground	(1809.5, 61.7, -789.5)	flags=Created, Untouchable;to=634;toPosition=(1802.0, 61.7, -780.1);startDirection=(-0.6, 0.0, 0.8);endDirection=(0.6, 0.0, -0.8)
+segment	16252	Pedestrian Connection Underground	(1809.5, 61.7, -789.5)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=19739;toPosition=(1795.3, 53.2, -800.7);startDirection=(-0.8, -0.5, -0.6);endDirection=(0.8, 0.5, 0.6)
+node	15539	Pedestrian Connection Surface	(1811.4, 61.7, -792.1)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	19731	Pedestrian Connection Surface	(1811.4, 61.7, -792.1)	flags=Created, Untouchable;to=13484;toPosition=(1809.5, 61.7, -789.5);startDirection=(-0.6, 0.0, 0.8);endDirection=(0.6, 0.0, -0.8)
+node	25168	Pedestrian Connection Surface	(1814.6, 65.2, -796.0)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	1784	Pedestrian Connection Surface	(1814.6, 65.2, -796.0)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=15539;toPosition=(1811.4, 61.7, -792.1);startDirection=(-0.6, 0.0, 0.8);endDirection=(0.6, 0.0, -0.8)
+node	21884	Pedestrian Connection Surface	(1818.8, 65.4, -801.3)	flags=Created, End, Untouchable, OnGround;segments=1;elevation=0;lane=29687:Basic Road:lane65472;line=0;problems=None
+segment	22308	Pedestrian Connection Surface	(1818.8, 65.4, -801.3)	flags=Created, Untouchable, End;to=25168;toPosition=(1814.6, 65.2, -796.0);startDirection=(-0.6, 0.0, 0.8);endDirection=(0.6, 0.0, -0.8)
+nodes	22664	Whisman VTA Light Rail Station		Pedestrian Connection Underground=3;Metro Station Track=2;Pedestrian Connection Surface=4;disabled=0
+station	48982	Lockheed Martin VTA Light Rail Station	(4610.4, 44.0, 1240.8)	model=Metro Entrance;flags=Created, CustomName, Completed, Active, ZonesUpdated;problems=None;access=6061(Oneway Road);powered=True;water=True;sewage=True;electricityBuffer=0;transport=Metro;ownVehicles=1;ends=2
+node	24014	Pedestrian Connection Underground	(4600.0, 32.1, 1224.9)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=4963:Metro Station Track:lane215081;line=0;problems=None
+node	15351	Pedestrian Connection Underground	(4597.6, 32.1, 1262.8)	flags=Created, End, Untouchable;segments=1;elevation=12;lane=4963:Metro Station Track:lane241068;line=0;problems=None
+node	23033	Pedestrian Connection Underground	(4593.0, 40.6, 1245.4)	flags=Created, Bend, Untouchable, ForbidLaneConnection;segments=2;elevation=4;lane=none;line=0;problems=None
+segment	15218	Pedestrian Connection Underground	(4593.0, 40.6, 1245.4)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=15351;toPosition=(4597.6, 32.1, 1262.8);startDirection=(0.3, -0.5, 1.0);endDirection=(-0.3, 0.5, -1.0)
+node	6933	Metro Station Track	(4580.4, 32.1, 1174.2)	flags=Created, Junction, Untouchable, Underground;segments=2;elevation=12;lane=none;line=0;problems=None
+node	4649	Metro Station Track	(4617.3, 32.1, 1313.4)	flags=Created, End, Untouchable, Underground;segments=1;elevation=12;lane=none;line=0;problems=None
+segment	4963	Metro Station Track	(4617.3, 32.1, 1313.4)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=6933;toPosition=(4580.4, 32.1, 1174.2);startDirection=(-0.3, 0.0, -1.0);endDirection=(0.3, 0.0, 1.0)
+node	31610	Pedestrian Connection Surface	(4604.6, 40.6, 1242.3)	flags=Created, Junction, Untouchable, OnGround, ForbidLaneConnection;segments=3;elevation=0;lane=none;line=0;problems=None
+segment	7111	Pedestrian Connection Underground	(4604.6, 40.6, 1242.3)	flags=Created, Untouchable;to=23033;toPosition=(4593.0, 40.6, 1245.4);startDirection=(-1.0, 0.0, 0.3);endDirection=(1.0, 0.0, -0.3)
+segment	3474	Pedestrian Connection Underground	(4604.6, 40.6, 1242.3)	flags=Created, Untouchable, End, NameVisible1, NameVisible2;to=24014;toPosition=(4600.0, 32.1, 1224.9);startDirection=(-0.3, -0.5, -1.0);endDirection=(0.3, 0.5, 1.0)
+node	18955	Pedestrian Connection Surface	(4607.7, 40.6, 1241.5)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	22577	Pedestrian Connection Surface	(4607.7, 40.6, 1241.5)	flags=Created, Untouchable;to=31610;toPosition=(4604.6, 40.6, 1242.3);startDirection=(-1.0, 0.0, 0.3);endDirection=(1.0, 0.0, -0.3)
+node	30894	Pedestrian Connection Surface	(4612.5, 44.1, 1240.2)	flags=Created, Middle, Untouchable, OnGround, ForbidLaneConnection;segments=2;elevation=0;lane=none;line=0;problems=None
+segment	29072	Pedestrian Connection Surface	(4612.5, 44.1, 1240.2)	flags=Created, Untouchable, NameVisible1, NameVisible2;to=18955;toPosition=(4607.7, 40.6, 1241.5);startDirection=(-1.0, 0.0, 0.3);endDirection=(1.0, 0.0, -0.3)
+node	8618	Pedestrian Connection Surface	(4619.1, 44.0, 1238.4)	flags=Created, End, Untouchable, OnGround;segments=1;elevation=0;lane=6061:Oneway Road:lane10289;line=0;problems=None
+segment	31637	Pedestrian Connection Surface	(4619.1, 44.0, 1238.4)	flags=Created, Untouchable, End;to=30894;toPosition=(4612.5, 44.1, 1240.2);startDirection=(-1.0, 0.0, 0.3);endDirection=(1.0, 0.0, -0.3)
+nodes	48982	Lockheed Martin VTA Light Rail Station		Pedestrian Connection Underground=3;Metro Station Track=2;Pedestrian Connection Surface=4;disabled=0
+tunnel	0			nodes=136/136;segments=141 (stations and tunnel; plan 141 plus the platforms);flooded=0;cover=12.0..12.0;aboveGround=0
+stop	31373	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(128.8, 50.0, -480.0)	flags=Created, Junction, Untouchable, Fixed;lane=6849:Metro Station Track:lane58679;offset=128;nextSegment=812;pathFlags=PathLength;pathLength=1927.929
+stop	10584	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(1806.7, 53.2, -786.6)	flags=Created, Junction, Untouchable, Fixed;lane=7223:Metro Station Track:lane191246;offset=128;nextSegment=2146;pathFlags=PathLength;pathLength=753.0487
+stop	10123	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(2459.6, 46.9, -390.3)	flags=Created, Junction, Untouchable, Fixed;lane=19723:Metro Station Track:lane121734;offset=128;nextSegment=25652;pathFlags=PathLength;pathLength=1172.448
+stop	29513	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(2600.0, 39.1, 612.5)	flags=Created, Junction, Untouchable, Fixed;lane=3799:Metro Station Track:lane43270;offset=128;nextSegment=25547;pathFlags=PathLength;pathLength=1377.422
+stop	17011	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(3973.0, 37.9, 388.5)	flags=Created, Junction, Untouchable, Fixed;lane=18117:Metro Station Track:lane243417;offset=128;nextSegment=26156;pathFlags=PathLength;pathLength=1334.507
+stop	15829	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(4602.2, 32.1, 1248.8)	flags=Created, Junction, Untouchable, Fixed;lane=4963:Metro Station Track:lane215081;offset=128;nextSegment=35423;pathFlags=PathLength;pathLength=1329.333
+stop	27985	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(3972.9, 37.9, 392.5)	flags=Created, Junction, Untouchable, Fixed;lane=18117:Metro Station Track:lane35059;offset=128;nextSegment=10537;pathFlags=PathLength;pathLength=1377.893
+stop	29690	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(2601.5, 39.1, 616.3)	flags=Created, Junction, Untouchable, Fixed;lane=3799:Metro Station Track:lane83023;offset=128;nextSegment=6543;pathFlags=PathLength;pathLength=1172.918
+stop	24360	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(2455.7, 46.9, -389.1)	flags=Created, Junction, Untouchable, Fixed;lane=19723:Metro Station Track:lane156449;offset=128;nextSegment=7197;pathFlags=PathLength;pathLength=753.5193
+stop	28984	VTA Orange Line - Downtown Mountain View / Lockheed Martin	(1804.2, 53.2, -783.5)	flags=Created, Junction, Untouchable, Fixed;lane=7223:Metro Station Track:lane214188;offset=128;nextSegment=27394;pathFlags=PathLength;pathLength=1934.753
+line	9	VTA Orange Line - Downtown Mountain View / Lockheed Martin		flags=Created, Complete, CompleteSet, CustomName;stops=10/10;vehicles=5;failedPaths=0;pendingPaths=0;target=5

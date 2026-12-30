@@ -1,0 +1,22 @@
+check	id	name	position	detail
+outside-node	3792	Highway	(-1162.6, 281.8, -8640.0)	building=Road Connection;ok
+outside-node	4689	Highway	(-3236.8, 28.0, 8640.0)	building=Road Connection;ok
+outside-node	6300	Highway	(-1184.6, 277.7, -8640.0)	building=Road Connection;ok
+outside-node	12067	Train Connection Track	(-8640.0, 80.0, 2729.8)	building=Train Connection;ok
+outside-node	12276	Highway	(1455.7, 138.7, -8640.0)	building=Road Connection;ok
+outside-node	12350	Highway	(8640.0, 49.9, -1786.2)	building=Road Connection;ok
+outside-node	12729	Highway	(-8640.0, 169.5, -212.5)	building=Road Connection;ok
+outside-node	13739	Highway	(8640.0, 45.8, -55.3)	building=Road Connection;ok
+outside-node	14836	Highway	(8640.0, 50.0, -1808.2)	building=Road Connection;ok
+outside-node	16478	Highway	(8640.0, 45.6, -77.3)	building=Road Connection;ok
+outside-node	17157	Highway	(8640.0, 44.0, 483.5)	building=Road Connection;ok
+outside-node	20847	Highway	(-8640.0, 171.3, -186.8)	building=Road Connection;ok
+outside-node	25303	Train Connection Track	(8640.0, 52.0, -2470.7)	building=Train Connection;ok
+outside-node	25895	Highway	(1477.7, 135.1, -8640.0)	building=Road Connection;ok
+outside-node	26391	Highway	(8640.0, 44.0, 505.5)	building=Road Connection;ok
+outside-node	27991	Airplane Connection Path	(7042.9, 93.0, -8640.0)	building=Airplane Connection;ok
+outside-node	29566	Highway	(-3209.5, 28.0, 8640.0)	building=Road Connection;ok
+station	8998	San Antonio Caltrain Station	(-2452.1, 53.4, 893.8)	connectionNodes=4;expected=4;waitingNodes=2;failedSegments=0;intercityTrains=1;ok
+station	18882	Sunnyvale Caltrain Station	(4273.9, 66.6, -2263.7)	connectionNodes=4;expected=4;waitingNodes=2;failedSegments=0;intercityTrains=2;ok
+station	39101	Downtown Mountain View Caltrain Station	(274.5, 63.0, -517.6)	connectionNodes=4;expected=4;waitingNodes=2;failedSegments=0;intercityTrains=2;ok
+airport	13208	Moffett Federal Airfield (KNUQ)	(2797.5, 44.0, 2090.6)	connectionNodes=2;expected=2;waitingNodes=1;failedSegments=0;apron=5783;intercityPlanes=1;flags=Created, CustomName, Completed, Active, ZonesUpdated;ok

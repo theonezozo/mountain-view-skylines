@@ -1,0 +1,49 @@
+kind	id	detail
+net	Airplane Line	ai=TransportLineAI;service=PublicTransport;subService=PublicTransportPlane;level=Level1;layer=PublicTransport;vehicleTypes=None;netService=PublicTransport;secondaryNetService=None;lineVehicleType=Plane
+lane	Airplane Line#0	type=PublicTransport;vehicle=None;category=All;stop=None;direction=Forward;speed=1;allowConnect=True;position=0
+net	Airplane Stop	ai=TaxiwayAI;service=PublicTransport;subService=PublicTransportPlane;level=Level1;layer=Default;vehicleTypes=Plane
+lane	Airplane Stop#0	type=Vehicle;vehicle=Plane;category=All;stop=None;direction=Both;speed=0.25;allowConnect=True;position=0
+lane	Airplane Stop#1	type=Pedestrian;vehicle=None;category=All;stop=Plane;direction=Both;speed=0.25;allowConnect=True;position=-5
+lane	Airplane Stop#2	type=None;vehicle=None;category=All;stop=None;direction=None;speed=1;allowConnect=True;position=-9
+lane	Airplane Stop#3	type=None;vehicle=None;category=All;stop=None;direction=None;speed=1;allowConnect=True;position=9
+net	Airplane Taxiway	ai=TaxiwayAI;service=PublicTransport;subService=PublicTransportPlane;level=Level1;layer=Default;vehicleTypes=Plane
+lane	Airplane Taxiway#0	type=Vehicle;vehicle=Plane;category=All;stop=None;direction=Forward;speed=1;allowConnect=True;position=0
+lane	Airplane Taxiway#1	type=None;vehicle=None;category=All;stop=None;direction=None;speed=1;allowConnect=True;position=-9
+lane	Airplane Taxiway#2	type=None;vehicle=None;category=All;stop=None;direction=None;speed=1;allowConnect=True;position=9
+net	Airplane Runway	ai=RunwayAI;service=PublicTransport;subService=PublicTransportPlane;level=Level1;layer=Default;vehicleTypes=Plane
+lane	Airplane Runway#0	type=Vehicle;vehicle=Plane;category=All;stop=None;direction=Forward;speed=3;allowConnect=True;position=0
+lane	Airplane Runway#1	type=None;vehicle=None;category=All;stop=None;direction=None;speed=1;allowConnect=True;position=-15
+lane	Airplane Runway#2	type=None;vehicle=None;category=All;stop=None;direction=None;speed=1;allowConnect=True;position=15
+net	Airplane Path	ai=FlightPathAI;service=PublicTransport;subService=PublicTransportPlane;level=Level1;layer=AirplanePaths;vehicleTypes=Plane
+lane	Airplane Path#0	type=Vehicle;vehicle=Plane;category=All;stop=None;direction=Both;speed=6;allowConnect=True;position=0
+net	Airplane Connection Path	ai=FlightPathAI;service=PublicTransport;subService=PublicTransportPlane;level=Level1;layer=AirplanePaths;vehicleTypes=Plane
+lane	Airplane Connection Path#0	type=Vehicle;vehicle=Plane;category=All;stop=None;direction=Both;speed=1;allowConnect=True;position=0
+lane	Airplane Connection Path#1	type=Pedestrian;vehicle=None;category=All;stop=Plane;direction=Both;speed=0.25;allowConnect=True;position=-5
+segment	27586	flags=Created, Untouchable, PathLength, NameVisible1, NameVisible2;path=9102;pathFindFlags=4;averageLength=12521.7;start=28731@(2747.2, 44.0, 2113.3)(Created, Junction, Untouchable, Fixed);end=5821@(7022.2, 93.0, -8589.3)(Created, Junction, Untouchable, Fixed)
+lookup	27586/start	found=True;at=(2747.2, 44.0, 2113.3);first=18674:1@128(Airplane Stop Pedestrian/None/Plane);distance=5.0;second=none
+stop-lane	27586/start	category=All;found=True;lane=0
+stop-lane	27586/start	category=None;found=True;lane=0
+lookup	27586/end	found=True;at=(7022.2, 93.0, -8589.3);first=8821:1@127(Airplane Connection Path Pedestrian/None/Plane);distance=5.0;second=none
+stop-lane	27586/end	category=All;found=True;lane=0
+stop-lane	27586/end	category=None;found=True;lane=0
+path	segment 27586 as the game asks	maxLength=20000;category=All;flags=4;found=True;length=12521.7;positions=12;start=18674:0@128(Airplane Stop Vehicle/Plane/None);end=8821:0@128(Airplane Connection Path Vehicle/Plane/None)
+path	segment 27586 with a longer limit	maxLength=1000000;category=All;flags=4;found=True;length=12521.7;positions=12;start=18674:0@128(Airplane Stop Vehicle/Plane/None);end=8821:0@128(Airplane Connection Path Vehicle/Plane/None)
+path	segment 27586 without a category	maxLength=1000000;category=None;flags=4;found=True;length=12521.7;positions=12;start=18674:0@128(Airplane Stop Vehicle/Plane/None);end=8821:0@128(Airplane Connection Path Vehicle/Plane/None)
+segment	14	flags=Created, Untouchable, PathLength, NameVisible1, NameVisible2;path=146362;pathFindFlags=4;averageLength=11928.75;start=5821@(7022.2, 93.0, -8589.3)(Created, Junction, Untouchable, Fixed);end=28731@(2747.2, 44.0, 2113.3)(Created, Junction, Untouchable, Fixed)
+lookup	14/start	found=True;at=(7022.2, 93.0, -8589.3);first=8821:1@127(Airplane Connection Path Pedestrian/None/Plane);distance=5.0;second=none
+stop-lane	14/start	category=All;found=True;lane=0
+stop-lane	14/start	category=None;found=True;lane=0
+lookup	14/end	found=True;at=(2747.2, 44.0, 2113.3);first=18674:1@128(Airplane Stop Pedestrian/None/Plane);distance=5.0;second=none
+stop-lane	14/end	category=All;found=True;lane=0
+stop-lane	14/end	category=None;found=True;lane=0
+path	segment 14 as the game asks	maxLength=20000;category=All;flags=4;found=True;length=11928.75;positions=12;start=8821:0@128(Airplane Connection Path Vehicle/Plane/None);end=18674:0@128(Airplane Stop Vehicle/Plane/None)
+path	segment 14 with a longer limit	maxLength=1000000;category=All;flags=4;found=True;length=11928.75;positions=12;start=8821:0@128(Airplane Connection Path Vehicle/Plane/None);end=18674:0@128(Airplane Stop Vehicle/Plane/None)
+path	segment 14 without a category	maxLength=1000000;category=None;flags=4;found=True;length=11928.75;positions=12;start=8821:0@128(Airplane Connection Path Vehicle/Plane/None);end=18674:0@128(Airplane Stop Vehicle/Plane/None)
+path	runway end 13056 from the stop	maxLength=20000;category=All;flags=4;found=True;length=1323.326;positions=12;start=18674:0@128(Airplane Stop Vehicle/Plane/None);end=5163:0@0(Airplane Path Vehicle/Plane/None)
+path	runway end 13056 to the stop	maxLength=20000;category=All;flags=4;found=True;length=789.2211;positions=11;start=5163:0@0(Airplane Path Vehicle/Plane/None);end=18674:0@128(Airplane Stop Vehicle/Plane/None)
+path	runway end 13056 to the outside	maxLength=20000;category=All;flags=4;found=True;length=10850.28;positions=12;start=5163:0@0(Airplane Path Vehicle/Plane/None);end=8821:0@128(Airplane Connection Path Vehicle/Plane/None)
+path	runway end 13056 from the outside	maxLength=20000;category=All;flags=4;found=True;length=11139.54;positions=12;start=8821:0@128(Airplane Connection Path Vehicle/Plane/None);end=5163:0@0(Airplane Path Vehicle/Plane/None)
+path	runway end 16387 from the stop	maxLength=20000;category=All;flags=4;found=True;length=1323.326;positions=12;start=18674:0@128(Airplane Stop Vehicle/Plane/None);end=5163:0@0(Airplane Path Vehicle/Plane/None)
+path	runway end 16387 to the stop	maxLength=20000;category=All;flags=4;found=True;length=789.2211;positions=11;start=5163:0@0(Airplane Path Vehicle/Plane/None);end=18674:0@128(Airplane Stop Vehicle/Plane/None)
+path	runway end 16387 to the outside	maxLength=20000;category=All;flags=4;found=True;length=10850.28;positions=12;start=5163:0@0(Airplane Path Vehicle/Plane/None);end=8821:0@128(Airplane Connection Path Vehicle/Plane/None)
+path	runway end 16387 from the outside	maxLength=20000;category=All;flags=4;found=True;length=11139.54;positions=12;start=8821:0@128(Airplane Connection Path Vehicle/Plane/None);end=5163:0@0(Airplane Path Vehicle/Plane/None)

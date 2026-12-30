@@ -1,0 +1,49 @@
+{
+  "retrieved_at_utc": "2026-12-06T23:29:39.554595+00:00",
+  "zoning_reference": "https://developmentpermits.mountainview.gov/about-permits/zoning",
+  "layers": {
+    "zoning": {
+      "url": "https://maps.mountainview.gov/arcgis/rest/services/Public/ZoningDistrict/FeatureServer/0",
+      "query": {
+        "where": "1=1",
+        "outFields": "OBJECTID,ZONECLASS,ZONEDESC,SUFFIX,OVERLAY_H,OVERLAY_SD,OVERLAY_OTH,PRECPLAN,ZONELABEL,PRECPL_SUB,PRECISEPLANLINK,LASTUPDATE",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "returnZ": "false",
+        "returnM": "false"
+      },
+      "features": 347,
+      "attribution": "City of Mountain View, California"
+    },
+    "general-plan": {
+      "url": "https://maps.mountainview.gov/arcgis/rest/services/Public/GPLU/MapServer/0",
+      "query": {
+        "where": "1=1",
+        "outFields": "OBJECTID,LANDUSECODE,LANDUSEDESC,LASTUPDATE",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "returnZ": "false",
+        "returnM": "false"
+      },
+      "features": 24,
+      "attribution": "City of Mountain View, California"
+    },
+    "street-centerlines": {
+      "url": "https://maps.mountainview.gov/arcgis/rest/services/Public/RoadCenterline/MapServer/0",
+      "query": {
+        "where": "1=1",
+        "outFields": "OBJECTID,CENTERLINEID,FULLNAME,ONEWAYDIR,ROADLEVEL,ROADCLASS,CENTERLINETYPE,OWNEDBY,MAINTBY,MUNILEFT,MUNIRIGHT,STREETTYPOLOGY,cStatus,FeatureRepresented,Lanes",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "returnZ": "false",
+        "returnM": "false",
+        "geometry": "{\"xmin\": -122.13327689762748, \"ymin\": 37.355881063600435, \"xmax\": -122.0247231023725, \"ymax\": 37.44211893639957, \"spatialReference\": {\"wkid\": 4326}}",
+        "geometryType": "esriGeometryEnvelope",
+        "inSR": "4326",
+        "spatialRel": "esriSpatialRelIntersects"
+      },
+      "features": 4310,
+      "attribution": "City of Mountain View, California"
+    }
+  }
+}

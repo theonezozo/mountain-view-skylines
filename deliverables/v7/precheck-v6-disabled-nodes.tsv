@@ -1,0 +1,33 @@
+building	model	nodeInfo	node	x	z	flags
+8998	Train Station	Pedestrian Connection Inside	18615	-2442.098	906.3713	Created, Disabled, End, Untouchable, OnGround
+8998	Train Station	Pedestrian Connection Inside	25922	-2437.121	912.6349	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+8998	Train Station	Pedestrian Connection Inside	20543	-2430.466	907.3472	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+8998	Train Station	Pedestrian Connection Inside	18654	-2452.051	893.844	Created, Disabled, End, Untouchable, OnGround
+8998	Train Station	Pedestrian Connection Inside	3506	-2457.028	887.5804	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+8998	Train Station	Pedestrian Connection Inside	22137	-2450.373	882.2927	Created, Disabled, Junction, Untouchable, OnGround, ForbidLaneConnection
+8998	Train Station	Pedestrian Connection Inside	9457	-2456.593	874.4631	Created, Disabled, End, Untouchable, OnGround
+8998	Train Station	Train Station Track	10425	-2503.447	944.8973	Created, Disabled, Junction, Untouchable, OnGround
+8998	Train Station	Train Station Track	11718	-2390.702	855.3179	Created, Disabled, Junction, Untouchable, OnGround
+13208	Airport	Pedestrian Connection Inside	3486	2775.572	2043.866	Created, Disabled, Bend, Untouchable, OnGround
+13208	Airport	Pedestrian Connection Inside	4278	2831.352	2087.152	Created, Disabled, End, Untouchable, OnGround
+13208	Airport	Pedestrian Connection Inside	4068	2819.26	2116.78	Created, Disabled, End, Untouchable, OnGround
+13208	Airport	Pedestrian Connection Inside	24008	2749.122	2108.677	Created, Disabled, Bend, Untouchable, OnGround
+13208	Airport	Pedestrian Connection Inside	3206	2760.458	2080.901	Created, Disabled, Middle, Untouchable, OnGround
+18882	Train Station	Pedestrian Connection Inside	18768	4267.763	-2278.507	Created, Disabled, End, Untouchable, OnGround
+18882	Train Station	Pedestrian Connection Inside	11891	4264.687	-2285.892	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+18882	Train Station	Pedestrian Connection Inside	18236	4256.84	-2282.624	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+18882	Train Station	Pedestrian Connection Inside	11235	4273.915	-2263.737	Created, Disabled, End, Untouchable, OnGround
+18882	Train Station	Pedestrian Connection Inside	14358	4276.991	-2256.352	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+18882	Train Station	Pedestrian Connection Inside	20023	4269.145	-2253.084	Created, Disabled, Junction, Untouchable, OnGround, ForbidLaneConnection
+18882	Train Station	Pedestrian Connection Inside	13832	4272.989	-2243.853	Created, Disabled, End, Untouchable, OnGround
+18882	Train Station	Train Station Track	13611	4337.304	-2298.806	Created, Disabled, Junction, Untouchable, OnGround
+18882	Train Station	Train Station Track	20975	4204.374	-2243.438	Created, Disabled, Junction, Untouchable, OnGround
+39101	Train Station	Pedestrian Connection Inside	19841	281.6306	-503.3288	Created, Disabled, End, Untouchable, OnGround
+39101	Train Station	Pedestrian Connection Inside	25604	285.2069	-496.1726	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+39101	Train Station	Pedestrian Connection Inside	17391	292.8103	-499.9725	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+39101	Train Station	Pedestrian Connection Inside	4803	274.478	-517.641	Created, Disabled, End, Untouchable, OnGround
+39101	Train Station	Pedestrian Connection Inside	32211	270.9017	-524.7971	Created, Disabled, Bend, Untouchable, OnGround, ForbidLaneConnection
+39101	Train Station	Pedestrian Connection Inside	9599	278.5051	-528.5969	Created, Disabled, Junction, Untouchable, OnGround, ForbidLaneConnection
+39101	Train Station	Pedestrian Connection Inside	9500	274.0347	-537.5421	Created, Disabled, End, Untouchable, OnGround
+39101	Train Station	Train Station Track	6529	213.6493	-478.298	Created, Disabled, Junction, Untouchable, OnGround
+39101	Train Station	Train Station Track	11315	342.4594	-542.6717	Created, Disabled, Junction, Untouchable, OnGround

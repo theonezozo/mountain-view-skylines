@@ -1,0 +1,96 @@
+2026-12-14T01:38:32.3239670Z Starting metro
+2026-12-14T01:38:43.6896320Z Loading saved city: Mountain View, California
+2026-12-14T01:38:46.8771900Z Removed the unsupported depth-of-field image effect to keep the game log small
+2026-12-14T01:40:13.0124830Z Level loaded: LoadGame
+2026-12-14T01:40:16.8788350Z Exported installed prefab inventory
+2026-12-14T01:40:16.9235860Z Building node audit: disabled nodes on active buildings=32, buildings=4, models: Train Station=27; Airport=5
+2026-12-14T01:40:16.9371340Z Adding the metro of the plan to the saved city
+2026-12-14T01:40:18.0047540Z Placing building batch: 0 -> 6
+2026-12-14T01:40:18.1741530Z Placed buildings: 6
+2026-12-14T01:40:18.1965220Z Electricity source network: 1 components, 1934 connected poles
+2026-12-14T01:40:18.2193430Z Electricity coverage: uncovered=3, real grid connections added=3, backup wires=0
+2026-12-14T01:40:18.2205190Z Added the metro stations: 6
+2026-12-14T01:40:18.9180140Z Built the metro tunnel: nodes=136, segments=131, station links=10, depth=12
+2026-12-14T01:40:21.6690160Z Created native Metro route: VTA Orange Line - Downtown Mountain View / Lockheed Martin
+2026-12-14T01:40:21.6740260Z Electricity source network: 1 components, 1939 connected poles
+2026-12-14T01:40:21.6785160Z Electricity coverage: uncovered=3, real grid connections added=3, backup wires=0
+2026-12-14T01:40:21.6792660Z Added the metro line
+2026-12-14T01:40:21.9263550Z Simulation: frame=117830, tick=8354, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:40:51.9373970Z Simulation: frame=119373, tick=8739, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:41:03.0048920Z Metro settling: 2048 actual simulation frames
+2026-12-14T01:41:03.0153800Z Electricity source network: 1 components, 1942 connected poles
+2026-12-14T01:41:03.0189200Z Electricity coverage: uncovered=0, real grid connections added=0, backup wires=0
+2026-12-14T01:41:03.0403560Z Waiting for native pathfinding: queued=501, pathUnits=24434
+2026-12-14T01:41:07.9751210Z Native pathfinding queue drained
+2026-12-14T01:41:08.0017750Z Simulation: frame=119877, tick=8882, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:41:38.0090250Z Simulation: frame=121410, tick=9266, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:41:47.7892200Z Metro settling: 2048 actual simulation frames
+2026-12-14T01:41:47.8057260Z Electricity source network: 1 components, 1942 connected poles
+2026-12-14T01:41:47.8093890Z Electricity coverage: uncovered=0, real grid connections added=0, backup wires=0
+2026-12-14T01:41:47.8108190Z Waiting for native pathfinding: queued=49, pathUnits=25133
+2026-12-14T01:41:48.6298670Z Native pathfinding queue drained
+2026-12-14T01:41:48.6484040Z Waiting for native pathfinding: queued=0, pathUnits=25253
+2026-12-14T01:41:48.6488340Z Native pathfinding queue drained
+2026-12-14T01:41:48.7186470Z Metro audit: stations=6, tunnelNodes=136, tunnelSegments=141, flooded=0, lines=1, faults=0
+2026-12-14T01:41:48.7276240Z Metro audit before the soak: 0 faults
+2026-12-14T01:42:00.8732660Z Metro test: 8192 frames from frame 121925
+2026-12-14T01:42:00.9713070Z Metro sample 0 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=0;caltrainRiders=0;passengersWaiting=11    
+2026-12-14T01:42:00.9715830Z Simulation: frame=121926, tick=10117, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:42:03.2946840Z Metro sample 128 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=1;underground=5;riders=0;caltrainRiders=0;passengersWaiting=14    
+2026-12-14T01:42:04.3985960Z Metro sample 194 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=0;caltrainRiders=0;passengersWaiting=17    
+2026-12-14T01:42:09.0574410Z Metro sample 449 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=0;caltrainRiders=0;passengersWaiting=19    
+2026-12-14T01:42:15.0599700Z Metro sample 769 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=1;underground=5;riders=1;caltrainRiders=0;passengersWaiting=24    
+2026-12-14T01:42:16.1561410Z Metro sample 832 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=0;underground=5;riders=1;caltrainRiders=0;passengersWaiting=25    
+2026-12-14T01:42:22.0277140Z Metro sample 1152 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=1;caltrainRiders=0;passengersWaiting=29    
+2026-12-14T01:42:27.0674040Z Metro sample 1408 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=1;underground=5;riders=3;caltrainRiders=0;passengersWaiting=28    
+2026-12-14T01:42:28.4263930Z Metro sample 1472 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=3;caltrainRiders=0;passengersWaiting=28    
+2026-12-14T01:42:30.7666780Z Metro sample 1600 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=3;caltrainRiders=0;passengersWaiting=30    
+2026-12-14T01:42:30.9780630Z Simulation: frame=123539, tick=10520, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:42:34.6628950Z Metro sample 1794 summary 0   trains=5;carriages=25;spawned=5;stopped=0;waiting=0;underground=5;riders=3;caltrainRiders=0;passengersWaiting=34    
+2026-12-14T01:42:39.1437540Z Metro sample 2049 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=1;underground=5;riders=3;caltrainRiders=0;passengersWaiting=35    
+2026-12-14T01:42:40.2563830Z Metro sample 2112 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=3;caltrainRiders=0;passengersWaiting=36    
+2026-12-14T01:42:47.4289510Z Metro sample 2498 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=1;underground=5;riders=24;caltrainRiders=0;passengersWaiting=26    
+2026-12-14T01:42:48.5255870Z Metro sample 2562 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=1;underground=5;riders=24;caltrainRiders=0;passengersWaiting=27    
+2026-12-14T01:42:49.5626090Z Metro sample 2624 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=0;underground=5;riders=24;caltrainRiders=0;passengersWaiting=27    
+2026-12-14T01:42:50.8094580Z Metro sample 2689 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=24;caltrainRiders=0;passengersWaiting=27    
+2026-12-14T01:42:53.0263050Z Metro sample 2816 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=1;underground=5;riders=24;caltrainRiders=0;passengersWaiting=30    
+2026-12-14T01:42:55.2394170Z Metro sample 2944 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=0;underground=5;riders=24;caltrainRiders=0;passengersWaiting=32    
+2026-12-14T01:42:56.4561390Z Metro sample 3009 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=24;caltrainRiders=0;passengersWaiting=34    
+2026-12-14T01:43:00.1432350Z Metro sample 3201 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=1;underground=5;riders=24;caltrainRiders=0;passengersWaiting=39    
+2026-12-14T01:43:01.0173040Z Simulation: frame=125175, tick=10929, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:43:01.4105670Z Metro sample 3265 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=0;underground=5;riders=24;caltrainRiders=0;passengersWaiting=41    
+2026-12-14T01:43:07.3803600Z Metro sample 3585 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=24;caltrainRiders=0;passengersWaiting=48    
+2026-12-14T01:43:12.4641170Z Metro sample 3841 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=24;caltrainRiders=0;passengersWaiting=60    
+2026-12-14T01:43:19.8309270Z Metro sample 4224 summary 0   trains=5;carriages=25;spawned=5;stopped=0;waiting=0;underground=5;riders=24;caltrainRiders=0;passengersWaiting=68    
+2026-12-14T01:43:23.6685740Z Metro sample 4416 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=1;underground=5;riders=25;caltrainRiders=0;passengersWaiting=69    
+2026-12-14T01:43:25.0102100Z Metro sample 4480 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=25;caltrainRiders=0;passengersWaiting=70    
+2026-12-14T01:43:26.3452450Z Metro sample 4546 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=1;underground=5;riders=43;caltrainRiders=0;passengersWaiting=31    
+2026-12-14T01:43:28.5258550Z Metro sample 4672 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=43;caltrainRiders=0;passengersWaiting=33    
+2026-12-14T01:43:29.8766230Z Metro sample 4736 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=43;caltrainRiders=0;passengersWaiting=36    
+2026-12-14T01:43:31.0271540Z Simulation: frame=126714, tick=11314, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:43:33.9646140Z Metro sample 4928 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=1;underground=5;riders=45;caltrainRiders=0;passengersWaiting=35    
+2026-12-14T01:43:35.1850890Z Metro sample 4992 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=45;caltrainRiders=0;passengersWaiting=37    
+2026-12-14T01:43:40.3567680Z Metro sample 5250 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=1;underground=5;riders=45;caltrainRiders=0;passengersWaiting=41    
+2026-12-14T01:43:41.7268670Z Metro sample 5312 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=0;underground=5;riders=45;caltrainRiders=0;passengersWaiting=42    
+2026-12-14T01:43:44.2943550Z Metro sample 5440 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=45;caltrainRiders=0;passengersWaiting=42    
+2026-12-14T01:43:48.3806440Z Metro sample 5632 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=1;underground=5;riders=45;caltrainRiders=0;passengersWaiting=49    
+2026-12-14T01:43:49.7067680Z Metro sample 5696 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=0;underground=5;riders=45;caltrainRiders=0;passengersWaiting=50    
+2026-12-14T01:43:54.5802720Z Metro sample 5952 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=45;caltrainRiders=0;passengersWaiting=55    
+2026-12-14T01:44:00.8135300Z Metro sample 6272 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=45;caltrainRiders=0;passengersWaiting=65    
+2026-12-14T01:44:01.0289200Z Simulation: frame=128214, tick=11689, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:44:07.5443510Z Metro sample 6592 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=1;underground=5;riders=73;caltrainRiders=0;passengersWaiting=38    
+2026-12-14T01:44:08.8097960Z Metro sample 6656 summary 0   trains=5;carriages=25;spawned=5;stopped=1;waiting=0;underground=5;riders=73;caltrainRiders=0;passengersWaiting=40    
+2026-12-14T01:44:11.0423690Z Metro sample 6784 summary 0   trains=5;carriages=25;spawned=5;stopped=0;waiting=0;underground=5;riders=73;caltrainRiders=0;passengersWaiting=41    
+2026-12-14T01:44:12.2893280Z Metro sample 6848 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=91;caltrainRiders=0;passengersWaiting=25    
+2026-12-14T01:44:28.1552790Z Metro sample 7681 summary 0   trains=5;carriages=25;spawned=5;stopped=3;waiting=0;underground=5;riders=91;caltrainRiders=0;passengersWaiting=48    
+2026-12-14T01:44:29.2949840Z Metro sample 7744 summary 0   trains=5;carriages=25;spawned=5;stopped=4;waiting=1;underground=5;riders=66;caltrainRiders=0;passengersWaiting=50    
+2026-12-14T01:44:30.7594090Z Metro sample 7808 summary 0   trains=5;carriages=25;spawned=5;stopped=4;waiting=0;underground=5;riders=66;caltrainRiders=0;passengersWaiting=52    
+2026-12-14T01:44:31.0422030Z Simulation: frame=129751, tick=12073, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-14T01:44:32.2073180Z Metro sample 7872 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=66;caltrainRiders=0;passengersWaiting=53    
+2026-12-14T01:44:33.4137550Z Metro sample 7936 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=1;underground=5;riders=68;caltrainRiders=0;passengersWaiting=53    
+2026-12-14T01:44:34.9764840Z Metro sample 8001 summary 0   trains=5;carriages=25;spawned=5;stopped=2;waiting=0;underground=5;riders=68;caltrainRiders=0;passengersWaiting=54    
+2026-12-14T01:44:39.1198570Z Waiting for native pathfinding: queued=102, pathUnits=27741
+2026-12-14T01:44:40.3919850Z Native pathfinding queue drained
+2026-12-14T01:44:40.5351330Z Metro audit: stations=6, tunnelNodes=136, tunnelSegments=141, flooded=0, lines=1, faults=0
+2026-12-14T01:44:40.5952490Z Metro passengers: peak riders=91, samples with riders=117 of 129, peak Caltrain riders=0, peak passengers waiting at a metro stop=71
+2026-12-14T01:44:52.7222480Z METRO TEST COMPLETE: 8199 frames, peak riders=91, samples with riders=117 of 129, peak Caltrain riders=0, peak passengers waiting at a metro stop=71

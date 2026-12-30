@@ -1,0 +1,40 @@
+City: Mountain View, California
+Simulation frame: 117268
+Buildings: 18204
+Residential buildings: 11358
+Citizens: 60319
+Network segments: 30578
+City population: 57908
+Native simulation errors: 0
+Vehicles: 3671
+Active citizen instances: 5955
+Outside connections: 16
+Unlocked tiles: 25
+Completed buildings: 12844
+Road access warnings: 0
+Abandoned buildings: 0
+Electricity warnings: 0
+Buildings without electricity coverage: 0
+Buildings with the no-electricity notification: 0
+Power poles not connected to the grid: 0
+Water warnings: 0
+Garbage warnings: 0
+Deathcare warnings: 3
+Unserved garbage warnings: 0
+Unserved deathcare warnings: 0
+Insufficient-service warnings: 0
+Level 2-3 workplaces below their service floor: 0
+Crime warnings: 7
+Garbage truck capacity/active: 945/65
+Hearse capacity/active: 171/31
+Electricity capacity/demand: 1922160/912576
+Water capacity/demand: 2570112/1127360
+Sewage capacity/demand: 1713600/1118720
+Water pollution: 0
+Flooded buildings: 0
+Invalid native lots: 2
+Official zoning conflicts: 0
+Open cells with the wrong official zone: 0 (allowed 78)
+Wastewater outlets without nearby water: 0
+Coastal terrain failures: 0
+Surface water cells: 130345

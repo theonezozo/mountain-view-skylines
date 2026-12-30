@@ -1,0 +1,84 @@
+frame	kind	id	model	position	flags	source	target	path	targetPosition
+0	summary	0			planes=2;flying=0;landing=0;takingOff=0;stopped=0;waiting=0				
+0	plane	6715	Aircraft Passenger	(2782.1, 44.0, 1922.1)	Created, Spawned, TransferToTarget, Importing, Exporting	47281	5821	258677	(2788.1, 44.0, 1907.3, 8.0)
+0	plane	7283	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+0	redirect	0			plane 7283 at (7022.2, 93.0, -8589.3) sent to the airport stop 28731: flags Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading -> Created, Spawned, TransferToSource, WaitingPath, Importing, Exporting, path 206891			
+193	summary	0			planes=3;flying=1;landing=0;takingOff=0;stopped=0;waiting=0				
+193	plane	6715	Aircraft Passenger	(2779.5, 44.0, 1860.6)	Created, Spawned, TransferToTarget, Importing, Exporting	47281	5821	258677	(2772.4, 44.0, 1857.9, 2.4)
+193	plane	7283	Aircraft Passenger	(6985.5, 112.0, -8493.0)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	206891	(6992.6, 153.5, -8513.8, 48.0)
+193	plane	14892	Aircraft Passenger	(7040.6, 93.0, -8634.2)	Created, Spawned, TransferToSource, Importing, Exporting	47281	5821	200449	(7039.8, 93.0, -8632.4, 8.0)
+577	summary	0			planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+577	plane	6715	Aircraft Passenger	(2607.0, 51.7, 2248.0)	Created, Spawned, TransferToTarget, Flying, Importing, Exporting	47281	5821	21056	(3045.5, 1691.0, 1877.5, 48.0)
+577	plane	7283	Aircraft Passenger	(7376.2, 310.3, -8843.3)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	206891	(7214.6, 1571.2, -8991.9, 48.0)
+577	plane	14892	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+1665	summary	0			planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+1665	plane	6715	Aircraft Passenger	(1593.8, 1231.8, 4790.0)	Created, Spawned, TransferToTarget, Flying, Importing, Exporting	47281	5821	21056	(3045.5, 1691.0, 1877.5, 48.0)
+1665	plane	7283	Aircraft Passenger	(8051.3, 1482.7, -11459.3)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	206891	(7214.6, 1571.2, -8991.9, 48.0)
+1665	plane	14892	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+2753	summary	0			planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+2753	plane	6715	Aircraft Passenger	(2913.9, 1676.5, 2195.4)	Created, Spawned, TransferToTarget, Flying, Importing, Exporting	47281	5821	21056	(3045.5, 1691.0, 1877.5, 48.0)
+2753	plane	7283	Aircraft Passenger	(7019.6, 1568.3, -8515.2)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	206891	(6921.3, 1567.8, -8273.3, 48.0)
+2753	plane	14892	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+3584	summary	0			planes=2;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+3584	plane	6715	Aircraft Passenger	(3858.6, 1701.3, -114.7)	Created, Spawned, TransferToTarget, Flying, Importing, Exporting	47281	5821	21056	(3957.2, 1702.8, -356.4, 48.0)
+3584	plane	7283	Aircraft Passenger	(6076.9, 1559.9, -6204.1)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	206891	(5977.2, 1559.8, -5959.9, 48.0)
+3776	summary	0			planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+3776	plane	6715	Aircraft Passenger	(4076.2, 1704.3, -648.0)	Created, Spawned, TransferToTarget, Flying, Importing, Exporting	47281	5821	21056	(4176.3, 1705.5, -893.1, 48.0)
+3776	plane	7283	Aircraft Passenger	(5859.2, 1558.2, -5670.8)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	163355	(5760.6, 1556.6, -5429.3, 48.0)
+3776	plane	14019	Aircraft Passenger	(7040.6, 93.0, -8634.2)	Created, Spawned, TransferToSource, Importing, Exporting	47281	5821	52173	(7039.8, 93.0, -8632.4, 8.0)
+4802	summary	0			planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+4802	plane	6715	Aircraft Passenger	(5237.0, 1719.0, -3492.2)	Created, Spawned, TransferToTarget, Flying, Importing, Exporting	47281	5821	63418	(5336.8, 1719.9, -3736.8, 48.0)
+4802	plane	7283	Aircraft Passenger	(4698.4, 1545.2, -2826.6)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	163355	(4599.4, 1543.3, -2583.8, 48.0)
+4802	plane	14019	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+5888	summary	0			planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+5888	plane	6715	Aircraft Passenger	(6470.3, 1731.3, -6514.2)	Created, Spawned, TransferToTarget, Flying, Importing, Exporting	47281	5821	100549	(6569.8, 1731.9, -6758.0, 48.0)
+5888	plane	7283	Aircraft Passenger	(3465.1, 1527.8, 195.4)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	184209	(3366.2, 1527.0, 437.7, 48.0)
+5888	plane	14019	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+6913	summary	0			planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+6913	plane	6715	Aircraft Passenger	(7229.6, 1254.2, -7620.4)	Created, Spawned, TransferToTarget, Arriving, Flying, Importing, Exporting	47281	5821	100549	(6997.6, 93.2, -8528.9, 8.0)
+6913	plane	7283	Aircraft Passenger	(3548.5, 649.6, 114.7)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	184209	(2773.4, 44.0, 1821.6, 24.0)
+6913	plane	14019	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+7169	summary	0			planes=2;flying=2;landing=0;takingOff=0;stopped=0;waiting=0				
+7169	plane	6715	Aircraft Passenger	(6625.9, 910.7, -7293.3)	Created, Spawned, TransferToTarget, Arriving, Flying, Importing, Exporting	47281	5821	100549	(6997.6, 93.2, -8528.9, 8.0)
+7169	plane	7283	Aircraft Passenger	(3916.9, 632.5, -291.5)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	28731	184209	(2773.4, 44.0, 1821.6, 24.0)
+7937	summary	0			planes=2;flying=2;landing=1;takingOff=0;stopped=0;waiting=0				
+7937	plane	6715	Aircraft Passenger	(6434.7, 498.3, -7029.7)	Created, Spawned, TransferToTarget, Arriving, Flying, Importing, Exporting	47281	5821	100549	(6997.6, 93.2, -8528.9, 8.0)
+7937	plane	7283	Aircraft Passenger	(2914.9, 145.1, 1437.9)	Created, Spawned, TransferToSource, Flying, Landing, Importing, Exporting	47281	28731	184209	(2773.4, 44.0, 1821.6, 24.0)
+8545	summary	0			planes=2;flying=0;landing=0;takingOff=0;stopped=0;waiting=0				
+8545	plane	6715	Aircraft Passenger	(7008.4, 99.2, -8553.7)	Created, Spawned, TransferToTarget, Arriving, Importing, Exporting	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+8545	plane	7283	Aircraft Passenger	(2612.8, 44.0, 2226.8)	Created, Spawned, TransferToSource, Importing, Exporting	47281	28731	202437	(2613.8, 44.0, 2235.3, 2.4)
+9153	summary	0			planes=2;flying=0;landing=0;takingOff=0;stopped=1;waiting=1				
+9153	plane	6715	Aircraft Passenger	(7081.3, 66.6, -8741.9)	Created, Spawned, TransferToTarget, Arriving, Importing, Exporting	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+9153	plane	7283	Aircraft Passenger	(2747.1, 44.0, 2113.3)	Created, Spawned, TransferToSource, WaitingPath, Stopped, Importing, Exporting	47281	5821	68211	(2747.1, 44.0, 2113.3, 1.0)
+9218	summary	0			planes=2;flying=0;landing=0;takingOff=0;stopped=1;waiting=0				
+9218	plane	6715	Aircraft Passenger	(7078.5, 67.8, -8734.5)	Created, Spawned, TransferToTarget, Arriving, Importing, Exporting	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+9218	plane	7283	Aircraft Passenger	(2747.1, 44.0, 2113.3)	Created, Spawned, TransferToSource, Stopped, Importing, Exporting	47281	5821	68211	(2747.1, 44.0, 2113.3, 1.0)
+10305	summary	0			planes=2;flying=0;landing=0;takingOff=0;stopped=1;waiting=0				
+10305	plane	6715	Aircraft Passenger	(7029.9, 89.6, -8609.1)	Created, Spawned, TransferToTarget, Arriving, Importing, Exporting	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+10305	plane	7283	Aircraft Passenger	(2747.1, 44.0, 2113.3)	Created, Spawned, TransferToSource, Stopped, Importing, Exporting	47281	5821	68211	(2747.1, 44.0, 2113.3, 1.0)
+11393	summary	0			planes=2;flying=0;landing=0;takingOff=0;stopped=1;waiting=0				
+11393	plane	6715	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToTarget, Arriving, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+11393	plane	7283	Aircraft Passenger	(2747.1, 44.0, 2113.3)	Created, Spawned, TransferToSource, Stopped, Importing, Exporting	47281	5821	68211	(2747.1, 44.0, 2113.3, 1.0)
+12548	summary	0			planes=2;flying=0;landing=0;takingOff=0;stopped=0;waiting=0				
+12548	plane	6715	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToTarget, Arriving, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+12548	plane	7283	Aircraft Passenger	(2714.6, 44.0, 2097.0)	Created, Spawned, TransferToSource, Importing, Exporting	47281	5821	68211	(2714.3, 44.0, 2091.9, 8.0)
+13441	summary	0			planes=2;flying=0;landing=0;takingOff=1;stopped=0;waiting=0				
+13441	plane	6715	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToTarget, Arriving, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+13441	plane	7283	Aircraft Passenger	(2598.8, 46.9, 2249.5)	Created, Spawned, TransferToSource, TakingOff, Importing, Exporting	47281	5821	61690	(2579.8, 52.0, 2296.3, 24.0)
+13505	summary	0			planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0				
+13505	plane	6715	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToTarget, Arriving, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+13505	plane	7283	Aircraft Passenger	(2568.9, 47.8, 2328.5)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	5821	61690	(3005.5, 1522.0, 1321.5, 48.0)
+13762	summary	0			planes=1;flying=1;landing=0;takingOff=0;stopped=0;waiting=0				
+13762	plane	7283	Aircraft Passenger	(2371.6, 173.8, 2853.0)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	5821	61690	(3005.5, 1522.0, 1321.5, 48.0)
+14017	summary	0			planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0				
+14017	plane	7283	Aircraft Passenger	(2111.5, 472.0, 3511.2)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	5821	61690	(3005.5, 1522.0, 1321.5, 48.0)
+14017	plane	11872	Aircraft Passenger	(7041.4, 93.0, -8636.3)	Created, Spawned, TransferToSource, Importing, Exporting	47281	5821	88502	(7040.8, 93.0, -8634.9, 8.0)
+15106	summary	0			planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0				
+15106	plane	7283	Aircraft Passenger	(2274.1, 1430.7, 3139.0)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	5821	61690	(3005.5, 1522.0, 1321.5, 48.0)
+15106	plane	11872	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+16193	summary	0			planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0				
+16193	plane	7283	Aircraft Passenger	(3497.8, 1527.8, 115.2)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	5821	61690	(3597.7, 1528.9, -129.5, 48.0)
+16193	plane	11872	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)
+16388	summary	0			planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0				
+16388	plane	7283	Aircraft Passenger	(3715.5, 1530.7, -418.0)	Created, Spawned, TransferToSource, Flying, Importing, Exporting	47281	5821	61690	(3813.2, 1532.0, -657.4, 48.0)
+16388	plane	11872	Aircraft Passenger	(7022.2, 93.0, -8589.3)	Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading	47281	5821	0	(7022.2, 93.0, -8589.3, 1.0)

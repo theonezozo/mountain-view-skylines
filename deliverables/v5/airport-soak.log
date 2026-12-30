@@ -1,0 +1,74 @@
+2026-12-13T11:53:49.7076860Z Starting airport
+2026-12-13T11:54:01.2251770Z Loading saved city: Mountain View, California
+2026-12-13T11:54:04.2869080Z Removed the unsupported depth-of-field image effect to keep the game log small
+2026-12-13T11:55:31.3884350Z Level loaded: LoadGame
+2026-12-13T11:55:35.4097340Z Exported installed prefab inventory
+2026-12-13T11:55:36.6659530Z Road segments: 34
+2026-12-13T11:55:36.6674560Z Placing building batch: 0 -> 1
+2026-12-13T11:55:36.8186260Z Placed buildings: 1
+2026-12-13T11:55:36.8389440Z Electricity source network: 1 components, 1923 connected poles
+2026-12-13T11:55:36.8476100Z Electricity coverage: uncovered=1, real grid connections added=1
+2026-12-13T11:55:36.8497780Z Added the airport: roads=34, sharedJunctions=1, buildings=1
+2026-12-13T11:55:37.1358640Z Simulation: frame=117605, tick=8427, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:56:07.1483460Z Simulation: frame=119143, tick=8812, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:56:16.0319370Z Airport settling: 2048 actual simulation frames
+2026-12-13T11:56:16.0672470Z Electricity source network: 1 components, 1926 connected poles
+2026-12-13T11:56:16.0708040Z Electricity coverage: uncovered=0, real grid connections added=0
+2026-12-13T11:56:16.0971760Z Refreshed the outside connection lines of 1 stations (2 connection nodes)
+2026-12-13T11:56:16.1385910Z Simulation: frame=119653, tick=8956, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:56:46.1687840Z Simulation: frame=121261, tick=9358, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:56:53.8682550Z Airport settling: 2048 actual simulation frames
+2026-12-13T11:56:53.8877460Z Electricity source network: 1 components, 1926 connected poles
+2026-12-13T11:56:53.8913170Z Electricity coverage: uncovered=0, real grid connections added=0
+2026-12-13T11:56:53.9518790Z Native intercity connection paths settled: segments=14
+2026-12-13T11:56:53.9646560Z Simulation: frame=121701, tick=9484, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:57:23.9709100Z Simulation: frame=123651, tick=9972, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:57:25.4880060Z Airport settling: 2049 actual simulation frames
+2026-12-13T11:57:25.5520530Z Electricity source network: 1 components, 1926 connected poles
+2026-12-13T11:57:25.5555460Z Electricity coverage: uncovered=0, real grid connections added=0
+2026-12-13T11:57:26.6351630Z Native intercity connection paths settled: segments=14
+2026-12-13T11:57:26.7793020Z Outside connections: nodes=17, withBuilding=17, buildings=17, trainConnections=2 (with both directions=2), trains=65, planeConnections=1 (with both directions=1), planes=2
+2026-12-13T11:57:26.7800980Z Airport audit: airports=1, flightPathNodes=34, flightPathSegments=33, faults=0
+2026-12-13T11:57:26.8347820Z Airport path diagnostics: rows=49
+2026-12-13T11:57:32.8758970Z Airport test: 16384 frames from frame 123753
+2026-12-13T11:57:32.9166240Z Airport sample 0 summary 0   planes=2;flying=0;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:57:32.9175140Z Airport redirect at frame 0: plane 7283 at (7022.2, 93.0, -8589.3) sent to the airport stop 28731: flags Created, Spawned, TransferToSource, Importing, Exporting, WaitingLoading -> Created, Spawned, TransferToSource, WaitingPath, Importing, Exporting, path 206891
+2026-12-13T11:57:32.9180330Z Simulation: frame=123754, tick=10383, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:57:35.9616340Z Airport sample 193 summary 0   planes=3;flying=1;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:57:42.8488270Z Airport sample 577 summary 0   planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:58:01.8572850Z Airport sample 1665 summary 0   planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:58:02.9579620Z Simulation: frame=125484, tick=10815, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:58:21.4885770Z Airport sample 2753 summary 0   planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:58:32.9902090Z Simulation: frame=127186, tick=11241, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:58:35.6228890Z Airport sample 3584 summary 0   planes=2;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:58:39.2623500Z Airport sample 3776 summary 0   planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:58:58.1402170Z Airport sample 4802 summary 0   planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:59:03.0045010Z Simulation: frame=128838, tick=11654, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:59:17.2658430Z Airport sample 5888 summary 0   planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:59:33.0190730Z Simulation: frame=130474, tick=12063, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T11:59:37.1868740Z Airport sample 6913 summary 0   planes=3;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:59:42.0757230Z Airport sample 7169 summary 0   planes=2;flying=2;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:59:57.0727100Z Airport sample 7937 summary 0   planes=2;flying=2;landing=1;takingOff=0;stopped=0;waiting=0    
+2026-12-13T11:59:57.0736790Z Airport landing seen at frame 7937
+2026-12-13T12:00:03.1146160Z Simulation: frame=131697, tick=12742, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T12:00:13.8735490Z Airport sample 8545 summary 0   planes=2;flying=0;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T12:00:25.3229060Z Airport sample 9153 summary 0   planes=2;flying=0;landing=0;takingOff=0;stopped=1;waiting=1    
+2026-12-13T12:00:25.3239440Z Airport boarding seen at frame 9153
+2026-12-13T12:00:32.4882900Z Airport sample 9218 summary 0   planes=2;flying=0;landing=0;takingOff=0;stopped=1;waiting=0    
+2026-12-13T12:00:33.1221300Z Simulation: frame=133012, tick=13443, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T12:00:52.3277090Z Airport sample 10305 summary 0   planes=2;flying=0;landing=0;takingOff=0;stopped=1;waiting=0    
+2026-12-13T12:01:03.1612020Z Simulation: frame=134585, tick=13836, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T12:01:14.9746570Z Airport sample 11393 summary 0   planes=2;flying=0;landing=0;takingOff=0;stopped=1;waiting=0    
+2026-12-13T12:01:38.9216380Z Simulation: frame=136299, tick=14265, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T12:01:39.0030280Z Airport sample 12548 summary 0   planes=2;flying=0;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T12:01:58.4518610Z Airport sample 13441 summary 0   planes=2;flying=0;landing=0;takingOff=1;stopped=0;waiting=0    
+2026-12-13T12:01:59.7229130Z Airport sample 13505 summary 0   planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T12:02:05.1346050Z Airport sample 13762 summary 0   planes=1;flying=1;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T12:02:08.9340670Z Simulation: frame=137723, tick=14621, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T12:02:10.1215790Z Airport sample 14017 summary 0   planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T12:02:31.5556530Z Airport sample 15106 summary 0   planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T12:02:38.9351650Z Simulation: frame=139251, tick=15003, paused=False, forced=False, speed=3, finalSpeed=4, loaded=True, complete=True
+2026-12-13T12:02:52.1359260Z Airport sample 16193 summary 0   planes=2;flying=1;landing=0;takingOff=0;stopped=0;waiting=0    
+2026-12-13T12:02:55.5793850Z Outside connections: nodes=17, withBuilding=17, buildings=17, trainConnections=2 (with both directions=2), trains=65, planeConnections=1 (with both directions=1), planes=2
+2026-12-13T12:02:55.5796550Z Airport audit: airports=1, flightPathNodes=34, flightPathSegments=33, faults=0
+2026-12-13T12:02:55.6058040Z AIRPORT TEST COMPLETE: 16388 frames; redirected=True, landing=True, boarding=True
