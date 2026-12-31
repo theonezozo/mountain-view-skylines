@@ -70,6 +70,7 @@ def enable_mod(path, mod):
     modified = original[:bool_start] + payload + original[bool_end:]
     if modified != original:
         backup = ROOT / "build" / ("userGameState-" + datetime.now().strftime("%Y%m%d-%H%M%S-%f") + ".cgs")
+        backup.parent.mkdir(parents=True, exist_ok=True)
         backup.write_bytes(original)
         temporary = path.with_suffix(".mountainview.tmp")
         temporary.write_bytes(modified)

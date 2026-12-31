@@ -85,11 +85,8 @@ requests](docs/mod-requests.md) describes its other requests: verification, repa
 After the first two commands above (the virtual environment and its requirements):
 
 ```bash
-mkdir -p build
 .venv/bin/python -m unittest discover -s tests -v
 ```
-
-`build/` is not in the repository, and one of the tests writes a settings backup there.
 
 ## How it works
 

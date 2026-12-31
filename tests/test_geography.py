@@ -1141,6 +1141,15 @@ class SettingsTests(unittest.TestCase):
             enable_mod(path, mod)
             self.assertEqual(path.read_bytes(), data)
 
+    def test_enable_mod_creates_the_backup_folder_in_a_fresh_checkout(self):
+        original = b"CGSF\x04\x00" + struct.pack("<ii", 0, 0)
+        with tempfile.TemporaryDirectory() as directory, patch("install_mod.ROOT", Path(directory)):
+            path = Path(directory) / "settings.cgs"
+            path.write_bytes(original)
+            enable_mod(path, Path(directory) / "MountainViewRecreation")
+            backups = list((Path(directory) / "build").glob("userGameState-*.cgs"))
+            self.assertEqual([backup.read_bytes() for backup in backups], [original])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -78,12 +78,11 @@ request writes which report, and [Keeping logs small](logs.md) how the logs are 
 ## Tests
 
 ```bash
-mkdir -p build
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-`build/` is not in the repository. One test writes a settings backup there, as the installer does, and fails if the
-folder is missing; `scripts/build_mod.py` creates it too.
+`build/` is not in the repository. `scripts/build_mod.py` and the installer's settings backup create it, so a fresh
+checkout needs no preparation.
 
 ## What the installer changes
 
