@@ -1286,5 +1286,15 @@ The data keeps the terms of its sources, described in
 `deliverables/` are Cities: Skylines save files of that data and need the game to open;
 no game assemblies are redistributed.
 
+Notices:
+
+- **City of Mountain View.** The City's GIS layers (road centerlines, zoning districts and
+  general-plan land use, copied into `data/planning/`) are provided by the City "as is" and
+  without warranty. This project is unofficial and is not endorsed by the City.
+- **Elevation.** United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data
+  courtesy of the U.S. Geological Survey, via Mapzen/AWS Terrain Tiles.
+- **Game.** Cities: Skylines is a trademark of Paradox Interactive. This project is unofficial
+  and is not affiliated with or endorsed by Paradox Interactive or Colossal Order.
+
 `data/preparation-report.json` records actual import counts and omissions.
 `data/layout-preview.png` is a geography preview, not an in-game screenshot.
