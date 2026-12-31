@@ -1,21 +1,30 @@
 # Correction rounds
 
-After the first delivery, the city was corrected and extended in rounds. Each round has a page that says what
-was wrong or missing, what changed in the [generation plan](../generation-plan.md) and in the importer, what the
-verification runs measured on the new save (the *Outcome* section) and what is still not right (the *Known
-limitations* section). Each round delivered a new save.
+After the first delivery, the city was corrected and extended in six rounds, each delivering a new save. A round's
+page says what was wrong or missing, what changed in the [generation plan](../generation-plan.md) and the importer,
+what the verification measured and what is still not right. Its known limitations add to the previous round's.
 
 | Round | Delivered | What it changed |
 |---|---|---|
-| [Second correction round](02-roads-rail-zoning-power.md) | version 2 | Roads, rail, zoning, power and workplace levels |
-| [Third correction round](03-crime-and-police.md) | version 3 | Crime and police |
-| [Fourth correction round](04-level-crossings-and-shoreline.md) | version 4 | Level crossings and Shoreline over Central |
-| [Fifth correction round](05-moffett-airfield.md) | version 5 | Moffett Federal Airfield (KNUQ) |
-| [Sixth correction round](06-bus-depot.md) | version 6 | The bus depot in VTA's North Division yard |
-| [Seventh correction round](07-vta-metro.md) | version 7 | VTA light rail as an underground metro |
+| [Second](02-roads-rail-zoning-power.md) | version 2 | Roads, rail, zoning, power and workplace levels |
+| [Third](03-crime-and-police.md) | version 3 | Crime and police |
+| [Fourth](04-level-crossings-and-shoreline.md) | version 4 | Level crossings and Shoreline over Central |
+| [Fifth](05-moffett-airfield.md) | version 5 | Moffett Federal Airfield (KNUQ) |
+| [Sixth](06-bus-depot.md) | version 6 | The bus depot in VTA's North Division yard |
+| [Seventh](07-vta-metro.md) | version 7 | VTA light rail as an underground metro |
 
-Each round's known limitations start from the previous round's, so read the list of the round you care about
-together with the ones before it. The first delivery predates all the corrections.
+## Verification
+
+Each build is checked twice: on the saved city, and after a separate game run loads the save and advances at least
+16,384 more simulation frames. The reports and photographs are in `deliverables/vN/`. In every round, both runs had:
+
+- no native simulation errors;
+- no road-access, abandoned, flooded, electricity, water or insufficient-service warnings;
+- no building without power and no unconnected power pole;
+- no level 2–3 workplace below its service floor;
+- no conflict with the official zoning.
+
+Each round's *Outcome* table adds the figures that vary and the gates specific to that round.
 
 ## Deliveries
 
