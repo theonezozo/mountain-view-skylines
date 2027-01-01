@@ -7,6 +7,7 @@ Start with the [project README](../README.md). Paths in code spans are relative 
 - [Playing](playing.md): loading the city and what its verification showed.
 - [Rebuilding](rebuilding.md): building it again from public data, the importer's reports and the tests.
 - [Importer requests](mod-requests.md): verification, repairs and the soak tests.
+- [Build your own city](build-your-own-city.md): the Copilot skill for another city, how to install and use it.
 - [Keeping logs small](logs.md): how the importer's logs are compacted and archived.
 
 **How it is made**

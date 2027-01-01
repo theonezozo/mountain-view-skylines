@@ -88,6 +88,12 @@ After the first two commands above (the virtual environment and its requirements
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
+### Build another city
+
+A GitHub Copilot skill, `city-to-skylines`, guides an agent through adapting this generator to another real place.
+It is a guided, multi-round project and not a switch: [Build your own city](docs/build-your-own-city.md) says what
+to expect and how to install the skill.
+
 ## How it works
 
 1. `scripts/fetch_geography.py` downloads the public data: OpenStreetMap, the City of Mountain View's GIS layers
@@ -107,7 +113,8 @@ After the first two commands above (the virtual environment and its requirements
 | `data/` | The generation plan (`city.xml`, `terrain.raw`, `zoning.raw` and `zone-target.raw`) and what it is made from: the City's official layers in `planning/`, `heightmap.png`, and `asset-mapping.json`, which records how each mapped place was matched to a game asset. See the [generation plan](docs/generation-plan.md) |
 | `mod/` | The C# importer mod, compiled against your installed copy of the game. No game assemblies are included |
 | `scripts/` | The Python tooling: fetching and preparing the data, building and installing the mod, and keeping its logs small |
-| `tests/` | Unit tests of the generation plan, the installer and the log tools |
+| `.github/skills/city-to-skylines/` | The Copilot skill for building another city, with its references and two helper scripts |
+| `tests/` | Unit tests of the generation plan, the installer, the log tools and the skill's helpers |
 | `docs/` | The detailed documentation |
 | `LICENSE`, `requirements.txt` | The MIT license and the Python dependencies |
 
@@ -121,6 +128,7 @@ The [documentation index](docs/README.md) lists every page. The main ones:
 - [Playing](docs/playing.md): the delivered city and what its verification showed.
 - [Rebuilding](docs/rebuilding.md): the full build instructions, the reports and the tests.
 - [Importer requests](docs/mod-requests.md): verification, repairs and the soak tests.
+- [Build your own city](docs/build-your-own-city.md): the Copilot skill for another city, and how to use it.
 - [Generation plan](docs/generation-plan.md): what the generated plan contains.
 - [Correction rounds](docs/rounds/README.md): how the city was corrected and extended after the first delivery.
 - [Data sources and attribution](docs/data-sources.md): where the data comes from and under what terms.
