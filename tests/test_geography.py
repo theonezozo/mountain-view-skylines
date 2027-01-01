@@ -1,3 +1,4 @@
+import contextlib
 import io
 import math
 import struct
@@ -7,7 +8,7 @@ import unittest
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 import numpy as np
 from shapely import contains_xy
@@ -19,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from airport import APPROACH_GAP, LOT_FRONT, RUNWAY_END, RUNWAY_SETBACK, access_node, axes, plan_airport, strip_of, to_plan, unzoned
 from fetch_geography import CENTER_LAT, CENTER_LON
-from install_mod import enable_mod, mono_hash, read_string, write_string
+from install_mod import enable_mod, main as install, mono_hash, read_string, write_string
 from prepare_geography import apply_surface_masks, prepare_foundations, project
 from planning import ZONE_VALUES, Planning, open_land_kind, permitted_kind
 from road_network import (
@@ -1149,6 +1150,67 @@ class SettingsTests(unittest.TestCase):
             enable_mod(path, Path(directory) / "MountainViewRecreation")
             backups = list((Path(directory) / "build").glob("userGameState-*.cgs"))
             self.assertEqual([backup.read_bytes() for backup in backups], [original])
+
+
+class InstallerTests(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root, self.data = Path(directory.name) / "repo", Path(directory.name) / "game"
+        (self.root / "build").mkdir(parents=True)
+        (self.root / "build/MountainViewRecreation.dll").write_bytes(b"dll")
+        (self.root / "data").mkdir()
+        (self.root / "data/city.xml").write_text("<city/>")
+        self.settings = b"CGSF\x04\x00" + struct.pack("<ii", 0, 0)
+        self.data.mkdir()
+        (self.data / "userGameState.cgs").write_bytes(self.settings)
+        self.mod = self.data / "Addons/Mods/MountainViewRecreation"
+        for name, value in (("ROOT", self.root), ("DATA", self.data), ("MOD", self.mod)):
+            patcher = patch(f"install_mod.{name}", value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        patcher = patch("install_mod.subprocess.run", return_value=Mock(returncode=1))  # the game is not running
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def install(self, *arguments):
+        with patch("sys.argv", ["install_mod.py", *arguments]), contextlib.redirect_stdout(io.StringIO()):
+            install()
+
+    def test_a_waiting_request_is_refused_before_anything_is_copied_or_enabled(self):
+        self.mod.mkdir(parents=True)
+        (self.mod / "request.txt").write_text("build\n")
+        for arguments in (("--request", "verify"), ()):
+            with self.subTest(arguments=arguments), self.assertRaisesRegex(RuntimeError, "already pending"):
+                self.install(*arguments)
+            self.assertEqual([path.name for path in self.mod.iterdir()], ["request.txt"])
+            self.assertEqual((self.mod / "request.txt").read_text(), "build\n")
+            self.assertEqual((self.data / "userGameState.cgs").read_bytes(), self.settings)
+            self.assertEqual(list((self.root / "build").glob("userGameState-*.cgs")), [])
+
+    def test_a_request_is_queued_after_the_files_are_installed_and_the_mod_enabled(self):
+        self.install("--request", "verify")
+        self.assertEqual((self.mod / "request.txt").read_text(), "verify\n")
+        self.assertEqual((self.mod / "MountainViewRecreation.dll").read_bytes(), b"dll")
+        self.assertEqual((self.mod / "city.xml").read_text(), "<city/>")
+        self.assertNotEqual((self.data / "userGameState.cgs").read_bytes(), self.settings)
+
+    def test_soak_lengths_are_accepted_exactly_where_the_importer_accepts_them(self):
+        for frames in ("4096", "4294967295"):
+            with self.subTest(frames=frames):
+                self.install("--request", "crime", "--frames", frames)
+                self.assertEqual((self.mod / "request.txt").read_text(), f"crime:{frames}\n")
+                (self.mod / "request.txt").unlink()
+        for frames in ("0", "4095", "-1", "4294967296"):
+            with self.subTest(frames=frames), contextlib.redirect_stderr(io.StringIO()):
+                with self.assertRaises(SystemExit):
+                    self.install("--request", "crime", "--frames", frames)
+                self.assertFalse((self.mod / "request.txt").exists())
+
+    def test_a_soak_length_without_a_soak_is_an_error(self):
+        with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            self.install("--request", "verify", "--frames", "4096")
+        self.assertFalse(self.mod.exists())
 
 
 if __name__ == "__main__":

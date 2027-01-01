@@ -3,8 +3,9 @@
 The importer does nothing until it is asked. `python3 scripts/install_mod.py --request <name>` copies the
 compiled mod and the generation plan into the game's mod folder, enables the mod and writes a one-shot
 `request.txt` there. The next launch of the game (the command is in [Rebuilding](rebuilding.md)) consumes the
-request and carries it out. Only one request can be pending at a time, and the game has to be fully quit while
-the installer runs. `--frames N` sets the length of a soak and applies to `crime`, `airport` and `metro` only.
+request and carries it out. Only one request can be pending at a time: while one is waiting, the installer refuses to run
+at all, before it changes anything, and the game has to be fully quit while it runs. `--frames N` sets the length of a
+soak, from 4,096 to 4,294,967,295 frames, and applies to `crime`, `airport` and `metro` only.
 
 | Request | What it does | Details |
 |---|---|---|

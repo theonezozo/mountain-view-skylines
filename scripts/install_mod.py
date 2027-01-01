@@ -11,6 +11,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = Path.home() / "Library/Application Support/Colossal Order/Cities_Skylines"
 MOD = DATA / "Addons/Mods/MountainViewRecreation"
+SOAKS = ("crime", "airport", "metro")
+# Outside this range the importer logs "Unknown request" and leaves request.txt pending (CrimeSampleFrames, a uint).
+MIN_FRAMES, MAX_FRAMES = 4096, 2**32 - 1
 
 
 def read_string(stream):
@@ -83,11 +86,18 @@ def main():
     parser.add_argument("--request", choices=("probe", "build", "verify", "repair", "terrain", "audit", "lots", "integrate", "settle", "diagnose", "crime", "airport", "metro"))
     parser.add_argument("--frames", type=int, help="soak length in simulation frames (crime, airport and metro requests only)")
     args = parser.parse_args()
-    if args.frames is not None and args.request not in ("crime", "airport", "metro"):
+    if args.frames is not None and args.request not in SOAKS:
         parser.error("--frames only applies to --request crime, airport or metro")
+    if args.frames is not None and not MIN_FRAMES <= args.frames <= MAX_FRAMES:
+        parser.error(f"--frames must be from {MIN_FRAMES} to {MAX_FRAMES}; the importer refuses any other length "
+                     "and leaves the request pending")
     running = subprocess.run(["pgrep", "-x", "Cities"], capture_output=True)
     if running.returncode == 0:
         raise RuntimeError("Quit Cities: Skylines before installing or enabling this mod")
+    request = MOD / "request.txt"
+    if request.exists():
+        raise RuntimeError("A request is already pending; it runs at the next game start, so nothing is installed or "
+                           "queued until it has run or been removed")
     MOD.mkdir(parents=True, exist_ok=True)
     shutil.copy2(ROOT / "build/MountainViewRecreation.dll", MOD)
     for filename in ("city.xml", "terrain.raw", "zoning.raw", "zone-target.raw"):
@@ -96,10 +106,7 @@ def main():
             shutil.copy2(source, MOD)
     enable_mod(DATA / "userGameState.cgs", MOD)
     if args.request:
-        request = MOD / "request.txt"
-        if request.exists():
-            raise RuntimeError("A request is already pending; do not launch a second generation")
-        request.write_text(args.request + (f":{args.frames}" if args.frames else "") + "\n")
+        request.write_text(args.request + (f":{args.frames}" if args.frames is not None else "") + "\n")
     print(f"Installed: {MOD}")
 
 
